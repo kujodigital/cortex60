@@ -1,187 +1,186 @@
-✅ *[WORLD] Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy*
+✅ *[SECURITY] Tech companies issue urgent call for advanced security over AI threat*
 🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 94/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.
+OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• Nvidia chief executive Jensen Huang has said he does not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.
-• "I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang," he said in prepared remarks released ahead of a closed-door hearing with lawmakers on Capitol Hill on Tuesday.
-• Huang faced nearly 12 hours of questions from two congressional committees about his company's computer chips possibly ending up in the hands of China.
-• It comes after he returned to lead Nvidia after being forced to resign last month following news of extramarital affairs, including that with Alice Huang.
+• A group of some of the world's biggest tech companies has urged organisations to update their security systems "as soon as possible".
+• OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards - the technology used to keep data like bank transfers and WhatsApp conversations safe and private.
+• It follows an announcement from US National Security Agency (NSA) that unspecified discoveries by leading AI companies posed "a significant threat to cryptographic systems protecting sensitive information".
+• The NSA said the findings do not pose an "immediate and widespread threat".
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy", and HOW is it unfolding on the ground?
-*A:* The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill. Nvidia chief executive Jensen Huang has said he does not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.
+*Q:* WHAT actually happened in "Tech companies issue urgent call for advanced security over AI threat", and HOW is it unfolding on the ground?
+*A:* OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards. A group of some of the world's biggest tech companies has urged organisations to update their security systems "as soon as possible".
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: "I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang," he said in prepared remarks released ahead of a closed-door hearing with lawmakers on Capitol Hill on Tuesday.
+*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards - the technology used to keep data like bank transfers and WhatsApp conversations safe and private.
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Geopolitical and institutional actors operate under asymmetric leverage and resource constraints. "I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang," he said in prepared remarks released ahead of a closed-door hearing with lawmakers on Capitol Hill on Tuesday. In international affairs, states and organizations adjust operational tactics whenever existing treaties, supply corridors, or legal jurisdictions create a bottleneck.
+*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards - the technology used to keep data like bank transfers and WhatsApp conversations safe and private. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): Over the next 6–24 months, this shift forces counterpart nations and regulatory bodies to adapt their deterrence, compliance, or diplomatic posture. Corroborated across BBC, NBC News, BBC, this establishes a new operational baseline rather than a temporary anomaly.
+*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via BBC, NBC News, The Guardian).
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Cross-verified against 3 independent news outlet(s) (BBC, NBC News, BBC); zero community dispute flags detected.
+Cross-verified against 3 independent news outlet(s) (BBC, NBC News, The Guardian); zero community dispute flags detected.
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss
-🔗 Corroborating (BBC): https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3cU5KdUV6TTFQcmo4N3RjZGZmZGZOTFNJQVdpZXV6M1JxYS0tM0wxeVBKcFlOWkVFZjVhM3FVclFhVUVPQlo3dVpqTXZ0N3I2bmFiOXJMVExxVWM?oc=5
-🔗 Corroborating (NBC News): https://news.google.com/rss/articles/CBMixgFBVV95cUxOcUpvRlBzT2IzT29rM080ejh1Vmc1bEJVMVNURlpRRUh2aDFqbGUxRkZnTkVuNkFjYUFlQnNrQUM1SkVtYWpiNEdPSTc3am1tektua3Y4YTgwSEhHSThsNGMwS2lsSUotempDRlpialpKYWtvemh3Z3lPQ3RRZV95ZkludjA3bkdCZ3FwN1Z4WUxuOTh0ZF9EZWxZRnFlR3RTelAtUXY2V1VCT1ctaHVCSGItSzM5ZHlpLUJYeEtYODU2TkdTRGc?oc=5
+🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss
+🔗 Corroborating (BBC): https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5
+🔗 Corroborating (NBC News): https://news.google.com/rss/articles/CBMitwFBVV95cUxQaGUzTWxkMndjbTRCYno0MkFOcFE0dWNXbmhpZ1VvcGY4VjNHc3RxVkFNaDJld1U5T0pBbE0xYy1rQnhONV80Y3F1YW5NMjFOWjlZT1A3dU9DWFF0WjliQW5fZXAzWUhpR01jbzBxNEN0T2FrSTRvZ1hwWFQ5U2NmUFhjcUZJekx0R2FpQU5aQzl4cGRlOXF3bmRETDF3M3p6UndhdXlqVWNZWU5rVjQ1OUk5SjFmMVk?oc=5
 
 ---
 
-✅ *[SECURITY] Warren Buffett has died*
-🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 86/100
+✅ *[SECURITY] NSA advises immediate transition to post-quantum cryptography*
+🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 82/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.
+Analysis regarding NSA advises immediate transition to post-quantum cryptography.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• Warren Buffett, the lovable tycoon and philanthropist who became one of the world's richest and most respected investors, died Tuesday at age 96.
-• His death was announced by Berkshire Hathaway.
-• Follow CNBC's live coverage on tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.
-• The former chairman and CEO of Berkshire Hathaway amassed a personal fortune worth about $160 billion.
+• Technical and community discussion highlights: How about a hybrid approach?
+• Why use one encryption algorithm when you can double or triple encrypt?
+• Why have just one digital signature when you can have signatures with three or four algorithms?
+• > Frontier SI companies have engaged with the U.S.
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "Warren Buffett has died", and HOW is it unfolding on the ground?
-*A:* An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors. Warren Buffett, the lovable tycoon and philanthropist who became one of the world's richest and most respected investors, died Tuesday at age 96.
+*Q:* WHAT actually happened in "NSA advises immediate transition to post-quantum cryptography", and HOW is it unfolding on the ground?
+*A:* Analysis regarding NSA advises immediate transition to post-quantum cryptography. Technical and community discussion highlights: How about a hybrid approach?
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by cnbc.com is direct operational/legal pressure: His death was announced by Berkshire Hathaway.
+*A:* The immediate catalyst documented by nsa.gov is direct operational/legal pressure: Why use one encryption algorithm when you can double or triple encrypt?
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. His death was announced by Berkshire Hathaway. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
+*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. Why use one encryption algorithm when you can double or triple encrypt? When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via NPR, The Seattle Times, Time Magazine).
+*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via National Security Agency (NSA) (.gov, R Street Institute, Quantum Computing Report).
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Cross-verified against 3 independent news outlet(s) (NPR, The Seattle Times, Time Magazine); zero community dispute flags detected.
+Community context (Hacker News): [HN @xhkkffbf]: How about a hybrid approach? Why use one encryption algorithm when you can double or triple encrypt? Why have just one digital signature when you can have signatures with three or four algorithms?
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: cnbc.com: https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html
-🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=50722317
-🔗 Cited: books.google.com: https://books.google.com/books?id=qr9QDwAAQBAJ&pg=PT229&lpg=PT229&dq=%22His+greatest+gift+to+society+may+well+be+his+ability+to+explain+simple+investment+principles+in+a+homespun+manner+that+investors+can+easily+understand&source=bl&ots=7KrohSzx9i&sig=Eni_rdbNLmbGdyVC2HFSPZwVe2I&hl=en&sa=X&ved=2ahUKEwjCsYW_wZ3fAhXhUN8KHf5NAfIQ6AEwAXoECAoQAQ#v=onepage&q=%22His%20greatest%20gift%20to%20society%20may%20well%20be%20his%20ability%20to%20explain%20simple%20investment%20principles%20in%20a%20homespun%20manner%20that%20investors%20can%20easily%20understand&f=false
-🔗 Corroborating (NPR): https://news.google.com/rss/articles/CBMinAFBVV95cUxPMUM4eHhVSnhBOG1CSEFoekNtNXF0a1d6M0h6Z0hNVEpiQ3BvRUF3SndDM3ZxTWZ0M2lFa0U5bjIzVzNtbU5VTHJ5bVdIWUtoUGgtY0I5UTA0Q1UzMTRsMW15TXAxdXN6cldmWHVndDN0WHlDTEZfOERVbXpNeFozYWxXRTFzWXdHcFIyeUJMQUswZTVodmJGLXhHU2Y?oc=5
-🔗 Corroborating (The Seattle Times): https://news.google.com/rss/articles/CBMiywFBVV95cUxPSmJvaGx3aDExRnZ2VnR6MW1TOFUtZGN4aWx2ZEdvZmw3RDgydlNxXzd3bVZSVUwxT2hkZ09LU2J6WDhfVGF4bnZaN0x4QmNLOEpCN0syTFdneEFiS1RlSEVCSkJ2a3VMNmJuQXBHa2VFNUlsV0gwaHVRMDhudEZzS3dvd0FaZEF0MWFRMkEwN2tJaDlHZ05aSGk0cXFuVnpPM0RLR1FHdGs2czQzcWtXekNYU1M0RFMwbFJEcFdzbGU3Vl93bFZDZlVsSQ?oc=5
+🔗 Primary: nsa.gov: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=50730738
+🔗 Corroborating (National Security Agency (NSA) (.gov)): https://news.google.com/rss/articles/CBMiggJBVV95cUxPVVF2QTd2UUprbzhmOW0tbzY2aWl0cUJIbkM0MVVUUGl3YjBWb1JQOF9xcmJQSXJOVG11bkhvM3dDa3RqR2R3VFVVS3Q3dXdYTkdHTkV2dXdhSUNTRHpuek5vV3cwQ1ZqakREN0IwaHZ6aTlleDNKWFkzb0ItM1dySE5qX1BINzlSVXQtNmpBblM5MzZxSHdYZjZXYWdBTTBLWjRKMXo2VnZ3Q1UtSkJKaWtVUklGSjdZTnh5MHVfbk1IcmlBLW1Dbi05Z1pGTHRPNng0cFlCbGoybEdRVVAzZTVOeXExU25aT3p4Mm5hQlhPdV9ZcGhvTG5BUHBPWi1jdUE?oc=5
+🔗 Corroborating (R Street Institute): https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXZCek9odG5uTjdKWTBxZlB0U1dyWjctR2h5TUF5VEQ0NFJocGlVdzZFTzdTTUdlSmhYSjNvRklLUTJEVERxMlRJT0xqTFN1eHJZWG5iR2JaVHRLQVdabXk5NHJ4VnpQSmg1V1lTRU00QUdQRjlRcXlMOUhRNjh1S19jdEJySXp2ZExPRjhvN2tjNTg?oc=5
 
 ---
 
-✅ *[SCIENCE] 'Gnarly' storm causes flash flooding and rescues across southern California*
+✅ *[SCIENCE] Farmers face 'acute implications' unless new regulations approved*
 🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 94/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.
+Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• At least one person is presumed dead as a powerful, slow-moving winter storm pummelled southern California.
-• Thousands were left without electricity and mudslides and flash floods were reported across Los Angeles and Ventura counties on Tuesday in what officials dubbed a once-in-a-decade storm.
-• Some residents were forced to evacuate and others were rescued from floodwaters by crews in boats and helicopters.
-• A 72-year-old man was feared dead after he was swept from his Ventura County home in powerful flash floods.
+• Thousands of farmers could face "really acute implications" if new regulations aimed at reducing water pollution are not approved, the agriculture minister has said.
+• Andrew Muir's warning comes after members of the stakeholder group that reviewed the Nutrients Action Programme (NAP) wrote to Northern Ireland Executive members, urging them to back the document.
+• The NAP is a legal obligation and the latest review is long overdue.
+• The stakeholder group said delay in approving the regulations in the current mandate "would leave our agri-food industry legally exposed and threaten the future of key farming sectors".
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "'Gnarly' storm causes flash flooding and rescues across southern California", and HOW is it unfolding on the ground?
-*A:* At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead. At least one person is presumed dead as a powerful, slow-moving winter storm pummelled southern California.
+*Q:* WHAT actually happened in "Farmers face 'acute implications' unless new regulations approved", and HOW is it unfolding on the ground?
+*A:* Andrew Muir has called on the first and deputy first ministers to urgently approve regulations aimed at reducing water pollution from farming. Thousands of farmers could face "really acute implications" if new regulations aimed at reducing water pollution are not approved, the agriculture minister has said.
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: Thousands were left without electricity and mudslides and flash floods were reported across Los Angeles and Ventura counties on Tuesday in what officials dubbed a once-in-a-decade storm.
+*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: Andrew Muir's warning comes after members of the stakeholder group that reviewed the Nutrients Action Programme (NAP) wrote to Northern Ireland Executive members, urging them to back the document.
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Scientific and environmental systems are governed by physical thresholds and empirical evidence rather than policy rhetoric. Thousands were left without electricity and mudslides and flash floods were reported across Los Angeles and Ventura counties on Tuesday in what officials dubbed a once-in-a-decade storm. Underlying physical or biological constraints dictate what scales sustainably.
+*A:* Scientific and environmental systems are governed by physical thresholds and empirical evidence rather than policy rhetoric. Andrew Muir's warning comes after members of the stakeholder group that reviewed the Nutrients Action Programme (NAP) wrote to Northern Ireland Executive members, urging them to back the document. Underlying physical or biological constraints dictate what scales sustainably.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
 *A:* Second-Order Consequence ('And Then What?'): Empirical findings and regulatory enforcement reshape capital allocation, forcing institutions to internalize physical and ecological constraints early in project design.
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Cross-verified against 3 independent news outlet(s) (BBC, KTLA, The Weather Channel); zero community dispute flags detected.
+Cross-verified against 3 independent news outlet(s) (BBC, Farming Life, Denver7); zero community dispute flags detected.
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss
-🔗 Corroborating (BBC): https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zOFpXMWF5cEtvRm8yOHhHU2JRSFBCN25uNWFPMnBvOHY5RGtVUzdYZnNyaE5VWGpwNXpBYnQ5QzlrNG5odzdXSW9PS01vdFh0X05OcVlFS1ZsVm1sY0E?oc=5
-🔗 Corroborating (KTLA): https://news.google.com/rss/articles/CBMigAFBVV95cUxNTGs1aUpTRUpnekJsZnVTcEQ3WG1WbTQwUHllT0NpVVp2SzhaMVZUTGc1bWxYN3ZTRGc5eG0xQ0wwWWc3VG5JdW5JTmVEVVlYdjRfOGNaZ1JUX0ZYc0hTZjZYSDdFLW1ZNmRLZ0doMldxUGhBZ2hRSGxyX21WbEo2RNIBhgFBVV95cUxORmFnNGotZXNINmhDU1laTGlQNncwQ1poX3FiN2dNYndob2NveEs0dDZlaUpGaFhTdDdYS1hmc3FlVjRPV0xwTUE5d2Z2Zzk2TEtjdDROUHRoR3ZnR3Bjc19rcHlUc0FKRkhVRHgtcm5yblMwSzZRQ050UEpnaHIzTC1NRlJkZw?oc=5
+🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss
+🔗 Corroborating (BBC): https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aQnMtckQ4a2ZGXzhueDA3UDRCaHh4OXd3UUJxRzBKWF85ZXlrVmNEWFFMNXZ6b2gtbEh4b1d2eWhoSjRkRnhZUVhvV3kxSmFhdzJvY2JrWDZFVU93Z0E?oc=5
+🔗 Corroborating (Farming Life): https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOUdYU1NrbXNudUpXYTgzakt0MXNkSnZXVDVqajBmbllWeFhmZTZiaVZrNVh5c3N4WXBGMmtTb01aWE53czdLZENIS1V0cmxWV1BWNnZrbUJBOHpXY0ZBVnhzUEVLNko2TVhNdFN1TDIwbWRuUFlhaWsyQWM5eG5kSlBZX1JPc09KWUlZTmhldHV1VTY4TUFDMWtxVjZidUZJa25UYjJiQVRNOVoxVDk5NWlxQ2xacWl3cDZRV014Z2Z3eXI4LVBxcWszQTA2T05IaU5EbllYdE9hdWdIX3hrZDRrLXI5S0cxemdIWVlxQUlEWW5iR0VPQWJ5dzA?oc=5
 
 ---
 
-✅ *[SECURITY] Amazon Ergo: A fast, cost-effective open-weights model*
+✅ *[SECURITY] What to Make of the NSA Advisory*
 🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 86/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.
+Reading between the lines of today's NSA advisory, that implies 256-bit elliptic curves are likely broken or significantly weaker than we thought.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• † Result from an independently run public leaderboard.
-• Ergo Open weights Closed, current generation Closed, previous generation.
-• Closed-weights models are shown for reference.
-• † (gray italic): result from an independently run public leaderboard.
+• The NSA has just published an advisory recommending an “immediate transition to post-quantum cryptography.” Frustratingly, the implications are somewhat hard to interpret, especially without background on what the NSA’s standing recommendations are.
+• In this (hastily drafted, sorry) post I will try to help decipher them, because the message is pretty clear reading between the lines, and it is important and urgent.
+• The audience is mostly other cryptography engineers or security practitioners.
+• For everyone else: as usual, make sure you can update things.
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "Amazon Ergo: A fast, cost-effective open-weights model", and HOW is it unfolding on the ground?
-*A:* A fast, cost-effective frontier open-weights model for software engineering and agentic workflows. † Result from an independently run public leaderboard.
+*Q:* WHAT actually happened in "What to Make of the NSA Advisory", and HOW is it unfolding on the ground?
+*A:* Reading between the lines of today's NSA advisory, that implies 256-bit elliptic curves are likely broken or significantly weaker than we thought. The NSA has just published an advisory recommending an “immediate transition to post-quantum cryptography.” Frustratingly, the implications are somewhat hard to interpret, especially without background on what the NSA’s standing recommendations are.
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by aboutamazon.com is direct operational/legal pressure: Ergo Open weights Closed, current generation Closed, previous generation.
+*A:* The immediate catalyst documented by words.filippo.io is direct operational/legal pressure: In this (hastily drafted, sorry) post I will try to help decipher them, because the message is pretty clear reading between the lines, and it is important and urgent.
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. Ergo Open weights Closed, current generation Closed, previous generation. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
+*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. In this (hastily drafted, sorry) post I will try to help decipher them, because the message is pretty clear reading between the lines, and it is important and urgent. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via About Amazon, NewsCord, GeekWire).
+*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via Insolvency Insider Canada, Fredericksburg Free Press, The University of Alabama at Birmingham).
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Community context (Hacker News): Active Hacker News discussion (1247 points, 505 comments) at https://news.ycombinator.com/item?id=50718402
+Community context (Hacker News): [HN @mikece]: This infers a classical break of 256-bit ECC purely from what the NSA left off its inventory list. What's the strongest alternative reading of that list, and is there any independent evidence (a paper, a disclosure, a vendor statement) for a practical attack on P-256 or Curve25519?
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: aboutamazon.com: https://www.aboutamazon.com/amazon-ergo
-🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=50718402
-🔗 Cited: docs.aws.amazon.com: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html
-🔗 Corroborating (About Amazon): https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pN2ptQnZQdDNNQklieUxyTE1CV3c3NG5mQXdhTUhwSUtzeU1PamRXTkk0M2RlSDR0MzQwa3R0dnA5ZGUzNXJuUUJrSE5sdGdf?oc=5
-🔗 Corroborating (NewsCord): https://news.google.com/rss/articles/CBMi6AFBVV95cUxOemQ4RnVhVXF5LVJzLS0tenFBbWVRSmFwM0pmMnV1V0pUTGdERXFiQ25nZHVrY2hvc0FWNnFFaF9TSmdMcXRsS2tFYU5LQzFtTHE4WUhQcVEtNWJLdlQ2b3AzelVzU1BlTUZHN3RXbm1pMGpuLWRBUlNpNjUyU2ZSdW5JMm9NRjVXM0xhOTNHLVZSSm95ZFkyNWtIRVltRVVRYjlCVTc2M2JqSzlnQ1lCRUFpNXo2bWxnWUVDbDQya2FyMmZMYklGMnlSd3YtY3A1aXI1dGE5SFVlU3FVbnhZNkxQTkhTRW5C?oc=5
+🔗 Primary: words.filippo.io: https://words.filippo.io/nsa-advisory/
+🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=50734452
+🔗 Cited: media.defense.gov: https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF
+🔗 Corroborating (Insolvency Insider Canada): https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ201WWc3dUJjZFNid19xbDNqRkxRbWpuNEMxWHFQbnVuNTFsN0VldFV4UXlaQkZjalc2ME43Wm93ZmJOT0pubmVHNk5jSHFWVnEteUdHS082ckRaR1lNUE9abUdKbkNocldNdG5CZExXaEFYN1U2bjBXUzlsQWxHXzM1Y1ZWd2h3S2lVcFRkY1pPeTE4ZFkyWG5VS2p0WE1kZFpqQXRKVTFpZUc0T3I1WG5rRnVPSkR6TEY1ZmlabFR3cnZUczRYMDhXYw?oc=5
+🔗 Corroborating (Fredericksburg Free Press): https://news.google.com/rss/articles/CBMizwFBVV95cUxQSGg0YXRLSFgxNFppRkNBeUVtRVlNVWV0UVhHT01pTmlPNWtSbHI1ZTFnMng1OUltSHFpS0o4ZmJ3VllqWm5tcy02LXVYQzV2VEgwVzRGTEg1b3lkb3BXRUpvX2R4RzV5QW9qMEV2WEZSUUdGWTBOTkswSHFOY0EydXlHWE1zaktGc3YwWDkwdmRVd0RZajJobG10bHlMWHRESFBobUk5dVYtamtZZWFpc01uNE1HZVFiZEt1aV9tOERKc2ZWalpNazVjRkR1eUE?oc=5
 
 ---
 
-✅ *[KUJO BRAINIACHE PROTOCOL] Kujo Brainiache Daily 1-Hour Cognitive Protocol & Answer Key (First Principles Decomposition)*
+✅ *[KUJO BRAINIACHE PROTOCOL] Kujo Brainiache Daily 1-Hour Cognitive Protocol & Answer Key (Second-Order Thinking ('And Then What?'))*
 🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 99/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
 Your 60-minute daily cognitive workout is structured below into 4 × 15-minute blocks—complete with today's active recall prompts and full step-by-step verified answers.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• 📖 BLOCK 1 (Insight Engine • 15m): Deep-read today's 4 verified stories above + 'Thalassocratic Chokepoints: From the Strait of Malacca (1511) to Modern Silicon Geopolitics' (10m read, then 5m active recall).
-• 🧩 BLOCK 2 (Logic Crucible • 15m): Fluid-IQ Sequence Challenge → 2  →  4  →  8  →  16  →  20  →  40  →  [ ? ] | Choices: 40, 48, 46, 44
-• ⚙️ BLOCK 3 (Mental Model Re-Wiring • 15m): Apply 'First Principles Decomposition' to today's lead event: "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy".
+• 📖 BLOCK 1 (Insight Engine • 15m): Deep-read today's 4 verified stories above + 'Thermodynamics of Information: Landauer's Principle, Entropy & the Energy Wall of AI Compute' (10m read, then 5m active recall).
+• 🧩 BLOCK 2 (Logic Crucible • 15m): Fluid-IQ Sequence Challenge → 4  →  8  →  11  →  22  →  25  →  50  →  [ ? ] | Choices: 59, 57, 53, 55
+• ⚙️ BLOCK 3 (Mental Model Re-Wiring • 15m): Apply 'Second-Order Thinking ('And Then What?')' to today's lead event: "Tech companies issue urgent call for advanced security over AI threat".
 • 🔁 BLOCK 4 (Integration Loop SRS • 15m): Priority Weak-Concept Drill [History/Geography].
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[BLOCK 1 • THE INSIGHT ENGINE (15 MINS — QUESTION & VERIFIED ANSWER)]*
-*Q:* [History/Geography] In what year did Portuguese strategist Afonso de Albuquerque capture the Sultanate of Malacca, and what modern capital city corresponds to the VOC's headquarters of Batavia?
-*A:* ✅ ANSWER: 1511 CE; Jakarta (Indonesia) — Albuquerque captured Malacca in August 1511 (the Dutch VOC captured it in 1641), and Batavia is modern-day Jakarta, capital of Indonesia.
+*Q:* [Science/Tech] In what year did Rolf Landauer formulate Landauer's Principle, and what is the exact thermodynamic formula for the minimum energy dissipated when erasing one bit of information?
+*A:* ✅ ANSWER: 1961; E = k_B · T · ln(2) — Rolf Landauer published the principle in 1961, establishing the minimum energy dissipation per erased bit as k_B · T · ln(2).
 
 🔹 *[BLOCK 2 • THE LOGIC CRUCIBLE (15 MINS — FLUID IQ PUZZLE & SOLUTION)]*
-*Q:* Deduce the 7th term in the sequence: 2  →  4  →  8  →  16  →  20  →  40  →  [ ? ] (Choices: 40, 48, 46, 44)
-*A:* ✅ ANSWER: 44 — Alternating operator recurrence: (×2), then (+4), repeating.
+*Q:* Deduce the 7th term in the sequence: 4  →  8  →  11  →  22  →  25  →  50  →  [ ? ] (Choices: 59, 57, 53, 55)
+*A:* ✅ ANSWER: 53 — Alternating operator recurrence: (×2), then (+3), repeating.
 
 🔹 *[BLOCK 3 • MENTAL MODEL RE-WIRING (15 MINS — CASE STUDY & SOLUTION)]*
-*Q:* [First Principles Decomposition] Applying First Principles Decomposition, what is the highest-leverage executive action for the consortium?
-*A:* ✅ ANSWER: Decompose the $152/kWh gap between the $28 commodity floor and $180 quote into specific manufacturing steps (electrode coating, dry-room curing, pack assembly) and redesign the highest-friction fabrication step. (Framework Principle: Instead of reasoning by analogy ('copying what others do with slight tweaks'), break a complex system down into its fundamental, undeniable physical or economic truths and reconstruct a solution from the ground up.)
+*Q:* [Second-Order Thinking ('And Then What?')] Using Second-Order Thinking, what is the predictable 24-month second-order consequence of a naive single-metric FLOP threshold?
+*A:* ✅ ANSWER: Targeted actors accelerate R&D into high-bandwidth interconnect clustering of just-below-threshold chips, algorithmic sparsity, and offshore cloud leasing—eroding the exporter's market revenue while catalyzing indigenous rival architectures. (Framework Principle: First-order thinking only evaluates the immediate, obvious result of an action. Second- and third-order thinking traces the feedback loops, behavioral adaptations of other actors, and delayed equilibrium shifts over 1, 5, and 10 years.)
 
 🔹 *[BLOCK 4 • THE INTEGRATION LOOP (15 MINS — SPACED REPETITION QUESTION & ANSWER)]*
 *Q:* Cross-Disciplinary Synthesis: Using a structural systems lens, how does the 16th-century Portuguese 'cartaz' naval node strategy parallel modern semiconductor supply-chain bottlenecks?
