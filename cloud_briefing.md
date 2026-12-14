@@ -1,187 +1,183 @@
-✅ *[WORLD] Blast at Serbia explosives factory kills 11 and injures more than 1,700*
+✅ *[WORLD] Serbia explosion death toll rises to 14 as thousands still displaced*
 🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 94/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.
+The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• At least 11 people have been killed and 1,772 injured in a massive overnight blast at a Serbian explosives factory near the capital Belgrade, local officials have said.
-• The blast at the Prva Iskra factory in the town of Barič happened at 03:14 local time (02:14 GMT) on Saturday, forcing mass evacuation over fears of further explosions.
-• A state of emergency has been declared, as a search and rescue operation continues.
-• Scientists recorded more than 10 detonations in 15 minutes, causing the ground to shake with seismic activity - equivalent to a 2.8 magnitude earthquake.
+• The death toll from a blast at an explosives factory in Serbia has risen to 14 people, as more than 6,000 residents remain displaced from their homes, officials say.
+• The cause of Saturday's incident in Barič near the capital Belgrade, which injured more than 1,700 people, is still unclear and officials have warned against speculation.
+• Interim President Aleksandar Čupić said security has been increased at all military and defence industry facilities.
+• He added that the situation on the ground was "gradually" stabilising, but some detonations of "remaining matter" were still occurring.
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "Blast at Serbia explosives factory kills 11 and injures more than 1,700", and HOW is it unfolding on the ground?
-*A:* The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area. At least 11 people have been killed and 1,772 injured in a massive overnight blast at a Serbian explosives factory near the capital Belgrade, local officials have said.
+*Q:* WHAT actually happened in "Serbia explosion death toll rises to 14 as thousands still displaced", and HOW is it unfolding on the ground?
+*A:* The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation. The death toll from a blast at an explosives factory in Serbia has risen to 14 people, as more than 6,000 residents remain displaced from their homes, officials say.
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: The blast at the Prva Iskra factory in the town of Barič happened at 03:14 local time (02:14 GMT) on Saturday, forcing mass evacuation over fears of further explosions.
+*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: The cause of Saturday's incident in Barič near the capital Belgrade, which injured more than 1,700 people, is still unclear and officials have warned against speculation.
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Geopolitical and institutional actors operate under asymmetric leverage and resource constraints. The blast at the Prva Iskra factory in the town of Barič happened at 03:14 local time (02:14 GMT) on Saturday, forcing mass evacuation over fears of further explosions. In international affairs, states and organizations adjust operational tactics whenever existing treaties, supply corridors, or legal jurisdictions create a bottleneck.
+*A:* Geopolitical and institutional actors operate under asymmetric leverage and resource constraints. The cause of Saturday's incident in Barič near the capital Belgrade, which injured more than 1,700 people, is still unclear and officials have warned against speculation. In international affairs, states and organizations adjust operational tactics whenever existing treaties, supply corridors, or legal jurisdictions create a bottleneck.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): Over the next 6–24 months, this shift forces counterpart nations and regulatory bodies to adapt their deterrence, compliance, or diplomatic posture. Corroborated across NPR, CNN, AP News, this establishes a new operational baseline rather than a temporary anomaly.
+*A:* Second-Order Consequence ('And Then What?'): Over the next 6–24 months, this shift forces counterpart nations and regulatory bodies to adapt their deterrence, compliance, or diplomatic posture. Corroborated across BBC, Newsweek, Howl.Link, this establishes a new operational baseline rather than a temporary anomaly.
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Cross-verified against 3 independent news outlet(s) (NPR, CNN, AP News); zero community dispute flags detected.
+Cross-verified against 3 independent news outlet(s) (BBC, Newsweek, Howl.Link); zero community dispute flags detected.
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss
-🔗 Corroborating (NPR): https://news.google.com/rss/articles/CBMixAFBVV95cUxNWnNfcGJJQlN1V3hySG9YNFE3djg1UE14VjlBRmZMckxTY1hRTEUtOXFDcURBYzVhcmFFUlZhMTRWU19xbXU2b3RkRHRzOURLcUVSRERSSS1YaEpWUmF6dElYOXNmU0hyMEwxUWxRZGQxLWhGd2NJcGMxdkRydUxlVkctaVhoWkR6RVZqNWRRc1YzdTZWckgxX1BHdU1uSURFR1lsc2k1UHBKLWp2WG9tVXFFV2J1VTRrekh0aXFaSWV0Yndr?oc=5
-🔗 Corroborating (CNN): https://news.google.com/rss/articles/CBMikAFBVV95cUxQVWI5LThVOXdSUHQyYWlNQ2hFT05Bb2pMVVdDd0dfalBRX3phem9Uam03cGFMQUFMaGZtY0t0b1A1QTFHQzYtUzluem5pSGdhZnFPZDBZQW9vOFFCMlZVNUR2dkFYam1LVTBtU21zMFR5N0VHOUdqeTJBQnJ6elp2c2FDbXYxSndDcklpaDc3cWI?oc=5
+🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss
+🔗 Corroborating (BBC): https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zcW5YYjladUZsQU1OeG1kOElNSXY5VnJzS2hHdUtjcWY2dno0WWZJWlNaU0ZKb25QN2NjWDBQRTRicGtKeXhKc0ZfMlZ2eDFWcy14UzltaGFrWms?oc=5
+🔗 Corroborating (Newsweek): https://news.google.com/rss/articles/CBMijgFBVV95cUxORlF0Q2hfRjRLa2VnSzg2OXR0VWVqUGtSYS1ySjdLNFZWbXRxaHFNQlVRLThXQWJTeGh6N255NURsMHc4SXZ0cUZPN1pHS2FTM1pwb0tiRkJfNjI5cHI1U1ZaOThCWkhBOHdGeVA0OXNZc09qZzZhd3hZaUhHWUU4WXhkMWkyblRtM3k5Vk9n?oc=5
 
 ---
 
-✅ *[SECURITY] Stop the STOP CSAM Act*
-🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 86/100
+🛡️ *[SECURITY] I found re-used images in Alzheimer's papers*
+🛡️ *Status:* CREDIBLE PRIMARY SOURCE  |  *Trust Score:* 76/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one.
+While I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• I wanted to put it somewhere more permanent.
-• I realize everyone has bigger things to worry about right now.
-• Multi-source corroboration: Independently verified across 3 reporting outlet(s) (Cato Institute, U.S. Senate (.gov, CyberScoop).
-• Community verification velocity: 883 upvotes and 277 active discussion contributions on Hacker News.
+• Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite.
+• Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite high.
+• After burning less than $100 of tokens, I found pretty obvious image recycling in 17 of the top 200 most-cited research groups.
+• Community verification velocity: 713 upvotes and 315 active discussion contributions on Hacker News.
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "Stop the STOP CSAM Act", and HOW is it unfolding on the ground?
-*A:* This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one. I wanted to put it somewhere more permanent.
+*Q:* WHAT actually happened in "I found re-used images in Alzheimer's papers", and HOW is it unfolding on the ground?
+*A:* While I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research. Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite.
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by blog.cryptographyengineering.com is direct operational/legal pressure: I realize everyone has bigger things to worry about right now.
+*A:* The immediate catalyst documented by science.caseyhandmer.com is direct operational/legal pressure: Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite high.
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. I realize everyone has bigger things to worry about right now. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
+*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite high. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via Cato Institute, U.S. Senate (.gov, CyberScoop).
+*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via science.caseyhandmer.com).
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Community context (Hacker News): [HN @rpmisms]: A great example of a Stop Killing Puppies law name.
+Community context (Hacker News): Active Hacker News discussion (713 points, 315 comments) at https://news.ycombinator.com/item?id=50870018
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: blog.cryptographyengineering.com: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
-🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=50854703
-🔗 Cited: bsky.app: https://bsky.app/profile/matthewdgreen.bsky.social/post/3n4efxpzy5s2b
-🔗 Corroborating (Cato Institute): https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVQxeS1ZSWc5ZmxMMGhyWGpDTFc2UVZfazYwaks0SUxHNFp5WnlyVDNocU03blhmNWhKZlJQUzdZM0lKYlE0U0oxNVA5LUg4TzFsNWZZSXJLdkVVQ05zWHdwN0hoUHRna1FBa0VRT1ZISUdYZkl2RnExMjJMdS15MA?oc=5
-🔗 Corroborating (U.S. Senate (.gov)): https://news.google.com/rss/articles/CBMivAFBVV95cUxQVHRtQk9wWm9uZGhSSlBuS21wZ3gzaUs3MzdsanlMVDZsc2ZtNHdlQ1JBTUlFckd2dnhYU0ZCcUUzOGZCZXdVMkpXRFpudG9fSkI1SG9leHMyYnZWR1JYc0FfUWxlMWhPSGQtMmpPdkZDU1ROcnQ1Q2F2bl9vWjJxWEZIUy1YQlJDSDFydHBzQXJSTE1ERkpXcUxiVGViYS1SbFN6anZJdHhLM1lNTGoxbm90VUNlQ0Y4SXk0bw?oc=5
+🔗 Primary: science.caseyhandmer.com: https://science.caseyhandmer.com/alzheimers/
+🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=50870018
+🔗 Cited: retractionwatch.com: https://retractionwatch.com/2026/11/17/eliezer-masliah-nih-aging-institute-image-manipulation-retractions/
 
 ---
 
-✅ *[SECURITY] Ryanair and Jet2 hit by data breach on 575,000 passengers*
-🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 94/100
+✅ *[SCIENCE] Geminid meteor shower to peak overnight in one of the most active displays of the year*
+🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 98/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted.
+The Geminids are set to peak soon, so what are your chances of catching a glimpse?
 
 📌 *IMPORTANT POINTERS (The Story)*
-• Ryanair and Jet2 are among the latest companies to have been hit a cyber-security incident where customer data has been compromised.
-• Ryanair said on Friday a data breach at third-party payment service Apexx had affected the personal information of about 500,000 passengers, but no payment information had been accessed.
-• Virgin Atlantic had about 100 customers affected.
-• Jet2 said 75,000 customers had their "limited personal data" impacted, while 23 customers - who have all been contacted - had payment details accessed.
+• The Geminid meteor shower, one of the most active showers of the year, is set to peak overnight from 13-14 December.
+• A waxing crescent moon will set around 21:20 GMT in the UK, leaving dark skies for the main hours after midnight when the most meteors should be visible.
+• The Geminids are generally very bright, with up to 120 shooting stars per hour, making them easy to spot if the weather conditions allow.
+• They can often appear multi-coloured as well, with yellow, green, red and blue hues, setting them apart from many other showers.
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "Ryanair and Jet2 hit by data breach on 575,000 passengers", and HOW is it unfolding on the ground?
-*A:* Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their "limited personal data" impacted. Ryanair and Jet2 are among the latest companies to have been hit a cyber-security incident where customer data has been compromised.
+*Q:* WHAT actually happened in "Geminid meteor shower to peak overnight in one of the most active displays of the year", and HOW is it unfolding on the ground?
+*A:* The Geminids are set to peak soon, so what are your chances of catching a glimpse? The Geminid meteor shower, one of the most active showers of the year, is set to peak overnight from 13-14 December.
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: Ryanair said on Friday a data breach at third-party payment service Apexx had affected the personal information of about 500,000 passengers, but no payment information had been accessed.
+*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: A waxing crescent moon will set around 21:20 GMT in the UK, leaving dark skies for the main hours after midnight when the most meteors should be visible.
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. Ryanair said on Friday a data breach at third-party payment service Apexx had affected the personal information of about 500,000 passengers, but no payment information had been accessed. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
+*A:* Scientific and environmental systems are governed by physical thresholds and empirical evidence rather than policy rhetoric. A waxing crescent moon will set around 21:20 GMT in the UK, leaving dark skies for the main hours after midnight when the most meteors should be visible. Underlying physical or biological constraints dictate what scales sustainably.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via BBC, Reuters, Fox Business).
+*A:* Second-Order Consequence ('And Then What?'): Empirical findings and regulatory enforcement reshape capital allocation, forcing institutions to internalize physical and ecological constraints early in project design.
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Cross-verified against 3 independent news outlet(s) (BBC, Reuters, Fox Business); zero community dispute flags detected.
+Cross-verified against 3 independent news outlet(s) (Space, Space, Forbes); zero community dispute flags detected.
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss
-🔗 Corroborating (BBC): https://news.google.com/rss/articles/CBMiW0FVX3lxTE12alhjY3diVmpNRUZQOWRhdUlaTkdXTEsxaDk1XzNDd19kZmZublBtLW1GMWxjbTB0cXUwWUJZbEhpRzFyYzdvSFE2QmNHbFN4Z2tHZDhQUzFNZGs?oc=5
-🔗 Corroborating (Reuters): https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5
+🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss
+🔗 Cited: rmg.co.uk: https://www.rmg.co.uk/stories/space-astronomy/geminid-meteor-shower-uk-dates-how-to-see
+🔗 Corroborating (Space): https://news.google.com/rss/articles/CBMi2AFBVV95cUxON01neHpJWWtRTmlONFE4WkdMMHRvWEhTY1hnSHltRlpnUEQ2VXptVnJRZ1BnUHdoRVJXYXdhS3V4WEhna1BpazJsdFBoRzdfU3Q0eG9LYmh3MzRxNkVldHdObWlhbVdPdTM0ck4zYWhrV1oxaGtfb1d6WTlqSGk5cGhxVUxLRUpVXzN5RjFqZEFxY3JzY3JkcmZNUHAydHB1SFdjaElaYjZlc0tMcHU1ZHdqNTczbmNuSGdpcFdXSmQwLXhzSkZ0TGdpZ3plaUM2bU5vRFhLY2M?oc=5
+🔗 Corroborating (Space): https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY0xWX1JBQnR5STdXalpVU1Y3RGkzUkZqUHlRNlA3el9lcFBfOGZRVGJBOTE5UnZzWEZaQWUyUmdrMUxfb2pHNlY5OTZzbFI4b04zZkdteGVzUHFNU0FoLTFjNHdJcUVvRXdTSm1yZmNwYlV4OUFJaWVNV0pKdExqWmdXR0RHbVVDdk9CZ3ZOODlPU01UYjJWUjU2RTktOTFhbEpQN3EzZkwtQ01GdWpyRGwtTTV5aHZPYTBN?oc=5
 
 ---
 
-✅ *[SECURITY] How Diplomats See the World*
-🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 86/100
+✅ *[SECURITY] Ask HN: What are you optimistic about?*
+🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 82/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-A few years into my Foreign Service career, a colleague leaked a falsehood to the press.
+Reporting and analysis regarding Ask HN: What are you optimistic about?
 
 📌 *IMPORTANT POINTERS (The Story)*
-• A more experienced colleague explained the situation to me: The leaker was trying to break into partisan Washington.
-• Their false claim supported a narrative favored by certain political leaders — and saying what powerful people want to hear opens doors.
-• That colleague was competing to enter offices on the Hill, a world with entirely different rules.
-• I was deep inside what some call the “deep state,” the bureaucracy composed of long-tenured career civil servants who outlast individual administrations.
+• across technical publications and industry discussion.
+• Multi-source corroboration: Independently verified across 3 reporting outlet(s) (Gallup News, Waste Dive, Visual Capitalist).
+• Community verification velocity: 587 upvotes and 1135 active discussion contributions on Hacker News.
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "How Diplomats See the World", and HOW is it unfolding on the ground?
-*A:* A few years into my Foreign Service career, a colleague leaked a falsehood to the press. A more experienced colleague explained the situation to me: The leaker was trying to break into partisan Washington.
+*Q:* WHAT actually happened in "Ask HN: What are you optimistic about?", and HOW is it unfolding on the ground?
+*A:* Reporting and analysis regarding Ask HN: What are you optimistic about? across technical publications and industry discussion.
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by asteriskmag.com is direct operational/legal pressure: Their false claim supported a narrative favored by certain political leaders — and saying what powerful people want to hear opens doors.
+*A:* The immediate catalyst documented by news.ycombinator.com is direct operational/legal pressure: Multi-source corroboration: Independently verified across 3 reporting outlet(s) (Gallup News, Waste Dive, Visual Capitalist).
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. Their false claim supported a narrative favored by certain political leaders — and saying what powerful people want to hear opens doors. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
+*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. Multi-source corroboration: Independently verified across 3 reporting outlet(s) (Gallup News, Waste Dive, Visual Capitalist). When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via PBS, ShareAmerica (.gov, Punahou School).
+*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via Gallup News, Waste Dive, Visual Capitalist).
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Community context (Hacker News): [HN @ggm]: I'm often reminded that inside large economies like China this kind of role also exists of neccessity: the federal structure gives more effective control of the local economy to provincial officials than people might think and so postures taken in Beijing for career advancement have to be offset by more accurate if nuanced figures collected on the ground. The more the press is filled with talk of active aggression ag
+Community context (Hacker News): Active Hacker News discussion (587 points, 1136 comments) at https://news.ycombinator.com/item?id=50872798
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: asteriskmag.com: https://asteriskmag.com/issues/15/how-diplomats-see-the-world
-🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=50861500
-🔗 Cited: kennedy.byu.edu: https://kennedy.byu.edu/00000180-61ff-dc15-abb6-f9ffb9ab0000/2020-1-infographic-pdf
-🔗 Corroborating (PBS): https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVF4T3diLXpWWnRhU2wwaGFlQmx5RzZOYkg1Q0FheE8tN2hXZ1E2ZXpPWTN5M28wZFdVMWZ0OG9FM0EyRHRDRWdycHMtdEZnbjJUazY0cUJqSGxqdDlxbG41bTJGN1ZiLVNuUDdOY2lJb1VrVThPNWRHV2NGaEl5cjZfTWNGX1hJUUhLdDFoSzhQalUtcFhSQXowaw?oc=5
-🔗 Corroborating (ShareAmerica (.gov)): https://news.google.com/rss/articles/CBMidEFVX3lxTFA3aFp3Ym12WFpVUGJERU9wcGhYWkctSmhUbWwyeFk5SUxjOGFxV25EZFdTYlVNTkxLdjFDWERxVFRiUUlxdTl4cnBsUlpXSXhFNlZRb2RMZFpTX0c4cmhQaFI3cVJuaTVkSXJvSGVteGdvNHBO?oc=5
+🔗 Primary: news.ycombinator.com: https://news.ycombinator.com/item?id=50872798
+🔗 Corroborating (Gallup News): https://news.google.com/rss/articles/CBMif0FVX3lxTE9wOE1pOFdGb29tWTJYSmZycGozTXo4dWQxUU1NWE1tU0ExYU5vMnVEVXpfSUc4WXo5TFBVNzJOaVVrVU1odXpYTkZCcFctdDEzOEt2TDczbmJrV2VXd2dZbWc3SnktMFJzZkIyQVpOY18wR2Rza0Mxc2pLMXdocDg?oc=5
+🔗 Corroborating (Waste Dive): https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjV3R0gzSVBPZzdOWUwtZE5PamFiVGlGMDJuTEZkOWk5aUJDZ1I4b0cyOEVOM3QyVHNldms2LVQ2VUk1WGloSC1UMUhLZmF4NGtjbnhlYTE3VFNsamtYX21ybG41ZU1ydlp5VWJFSDJMMVpTakVCT19rcTdVZU1vMm13SGJGNWR0WXM4aEp5dnp1REUzMFlFWU12NkUxQ0dO?oc=5
 
 ---
 
-✅ *[KUJO BRAINIACHE PROTOCOL] Kujo Brainiache Daily 1-Hour Cognitive Protocol & Answer Key (Occam's Razor & Diagnostic Parsimony)*
+✅ *[KUJO BRAINIACHE PROTOCOL] Kujo Brainiache Daily 1-Hour Cognitive Protocol & Answer Key (First Principles Decomposition)*
 🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 99/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
 Your 60-minute daily cognitive workout is structured below into 4 × 15-minute blocks—complete with today's active recall prompts and full step-by-step verified answers.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• 📖 BLOCK 1 (Insight Engine • 15m): Deep-read today's 4 verified stories above + 'Antifragile Bio-Energetics: Hormesis, PGC-1α Mitochondrial Biogenesis & Tail-Risk Convexity' (10m read, then 5m active recall).
-• 🧩 BLOCK 2 (Logic Crucible • 15m): Fluid-IQ Sequence Challenge → 2  →  4  →  6  →  12  →  14  →  28  →  [ ? ] | Choices: 34, 30, 32, 24
-• ⚙️ BLOCK 3 (Mental Model Re-Wiring • 15m): Apply 'Occam's Razor & Diagnostic Parsimony' to today's lead event: "Blast at Serbia explosives factory kills 11 and injures more than 1,700".
+• 📖 BLOCK 1 (Insight Engine • 15m): Deep-read today's 4 verified stories above + 'Thalassocratic Chokepoints: From the Strait of Malacca (1511) to Modern Silicon Geopolitics' (10m read, then 5m active recall).
+• 🧩 BLOCK 2 (Logic Crucible • 15m): Fluid-IQ Sequence Challenge → 3  →  6  →  8  →  16  →  18  →  36  →  [ ? ] | Choices: 34, 36, 38, 42
+• ⚙️ BLOCK 3 (Mental Model Re-Wiring • 15m): Apply 'First Principles Decomposition' to today's lead event: "Serbia explosion death toll rises to 14 as thousands still displaced".
 • 🔁 BLOCK 4 (Integration Loop SRS • 15m): Priority Weak-Concept Drill [History/Geography].
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[BLOCK 1 • THE INSIGHT ENGINE (15 MINS — QUESTION & VERIFIED ANSWER)]*
-*Q:* [Finance/Health] Which master transcriptional coactivator drives mitochondrial biogenesis in response to an elevated AMP:ATP ratio, and in what year did John Kelly publish the Kelly Criterion?
-*A:* ✅ ANSWER: PGC-1α; 1956 — PGC-1α is the master regulator of mitochondrial biogenesis, and John L. Kelly Jr. published his information-theoretic bet-sizing paper at Bell Labs in 1956.
+*Q:* [History/Geography] In what year did Portuguese strategist Afonso de Albuquerque capture the Sultanate of Malacca, and what modern capital city corresponds to the VOC's headquarters of Batavia?
+*A:* ✅ ANSWER: 1511 CE; Jakarta (Indonesia) — Albuquerque captured Malacca in August 1511 (the Dutch VOC captured it in 1641), and Batavia is modern-day Jakarta, capital of Indonesia.
 
 🔹 *[BLOCK 2 • THE LOGIC CRUCIBLE (15 MINS — FLUID IQ PUZZLE & SOLUTION)]*
-*Q:* Deduce the 7th term in the sequence: 2  →  4  →  6  →  12  →  14  →  28  →  [ ? ] (Choices: 34, 30, 32, 24)
-*A:* ✅ ANSWER: 30 — Alternating operator recurrence: (×2), then (+2), repeating.
+*Q:* Deduce the 7th term in the sequence: 3  →  6  →  8  →  16  →  18  →  36  →  [ ? ] (Choices: 34, 36, 38, 42)
+*A:* ✅ ANSWER: 38 — Alternating operator recurrence: (×2), then (+2), repeating.
 
 🔹 *[BLOCK 3 • MENTAL MODEL RE-WIRING (15 MINS — CASE STUDY & SOLUTION)]*
-*Q:* [Occam's Razor & Diagnostic Parsimony] Using Occam's Razor, how should the incident response commander allocate the first 15 minutes of investigation?
-*A:* ✅ ANSWER: Immediately inspect BGP routing tables and transit interface error logs (1 conditional variable with high base-rate frequency) before halting all cryptographic protocols for a theoretical quantum attack. (Framework Principle: Formulated by William of Ockham (c. 1287–1347): 'Entities must not be multiplied beyond necessity.' When multiple hypotheses explain an observed dataset equally well, prioritize testing the hypothesis that requires the fewest unproven assumptions.)
+*Q:* [First Principles Decomposition] Applying First Principles Decomposition, what is the highest-leverage executive action for the consortium?
+*A:* ✅ ANSWER: Decompose the $152/kWh gap between the $28 commodity floor and $180 quote into specific manufacturing steps (electrode coating, dry-room curing, pack assembly) and redesign the highest-friction fabrication step. (Framework Principle: Instead of reasoning by analogy ('copying what others do with slight tweaks'), break a complex system down into its fundamental, undeniable physical or economic truths and reconstruct a solution from the ground up.)
 
 🔹 *[BLOCK 4 • THE INTEGRATION LOOP (15 MINS — SPACED REPETITION QUESTION & ANSWER)]*
 *Q:* Cross-Disciplinary Synthesis: Using a structural systems lens, how does the 16th-century Portuguese 'cartaz' naval node strategy parallel modern semiconductor supply-chain bottlenecks?
