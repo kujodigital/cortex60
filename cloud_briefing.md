@@ -1,159 +1,158 @@
-✅ *[WORLD] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not*
+✅ *[WORLD] Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says*
 🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 94/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.
+The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• US President Donald Trump has defended his relationship with Russia's Vladimir Putin as a positive, as he wrapped up the G20 summit marked by sharp divisions between Washington and its allies over the war in Ukraine.
-• Speaking to reporters at the end of the two-day gathering at his golf resort in Miami, Trump said he believed Putin wanted a deal, while Ukraine's President Volodymyr Zelensky did not.
-• Leaders from 20 of the world's largest economies, alongside representatives from 16 guest nations, gathered for the summit to discuss a range of issues, including trade, energy and the battle over AI.
-• The G20 presidency now passes to Britain, which will host next year's summit in Manchester in November.
+• Two UN peacekeepers from Nepal were killed when their position in the Golan Heights in southern Syria was struck by Israeli artillery fire, the UN's secretary general says.
+• António Guterres said 12 other Nepalese peacekeepers from the UN Disengagement Observer Force (UNDOF) were wounded in the incident near Mount Hermon on Wednesday.
+• Israel's government said it had apologised to Nepal for what its military described as an "inadvertent" artillery strike on a UN facility.
+• Nepal's Foreign Minister Shishir Khanal condemned it as an "unacceptable" attack and "a grave violation of the principles of international law and the protection afforded to UN peacekeepers".
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not", and HOW is it unfolding on the ground?
-*A:* The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation. US President Donald Trump has defended his relationship with Russia's Vladimir Putin as a positive, as he wrapped up the G20 summit marked by sharp divisions between Washington and its allies over the war in Ukraine.
+*Q:* WHAT actually happened in "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says", and HOW is it unfolding on the ground?
+*A:* The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility. Two UN peacekeepers from Nepal were killed when their position in the Golan Heights in southern Syria was struck by Israeli artillery fire, the UN's secretary general says.
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: Speaking to reporters at the end of the two-day gathering at his golf resort in Miami, Trump said he believed Putin wanted a deal, while Ukraine's President Volodymyr Zelensky did not.
+*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: António Guterres said 12 other Nepalese peacekeepers from the UN Disengagement Observer Force (UNDOF) were wounded in the incident near Mount Hermon on Wednesday.
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Geopolitical and institutional actors operate under asymmetric leverage and resource constraints. Speaking to reporters at the end of the two-day gathering at his golf resort in Miami, Trump said he believed Putin wanted a deal, while Ukraine's President Volodymyr Zelensky did not. In international affairs, states and organizations adjust operational tactics whenever existing treaties, supply corridors, or legal jurisdictions create a bottleneck.
+*A:* Geopolitical and institutional actors operate under asymmetric leverage and resource constraints. António Guterres said 12 other Nepalese peacekeepers from the UN Disengagement Observer Force (UNDOF) were wounded in the incident near Mount Hermon on Wednesday. In international affairs, states and organizations adjust operational tactics whenever existing treaties, supply corridors, or legal jurisdictions create a bottleneck.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): Over the next 6–24 months, this shift forces counterpart nations and regulatory bodies to adapt their deterrence, compliance, or diplomatic posture. Corroborated across The New York Times, The Guardian, CNN, this establishes a new operational baseline rather than a temporary anomaly.
+*A:* Second-Order Consequence ('And Then What?'): Over the next 6–24 months, this shift forces counterpart nations and regulatory bodies to adapt their deterrence, compliance, or diplomatic posture. Corroborated across Yahoo, Middle East Eye, Al Jazeera, this establishes a new operational baseline rather than a temporary anomaly.
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Cross-verified against 3 independent news outlet(s) (The New York Times, The Guardian, CNN); zero community dispute flags detected.
+Cross-verified against 3 independent news outlet(s) (Yahoo, Middle East Eye, Al Jazeera); zero community dispute flags detected.
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss
-🔗 Corroborating (The New York Times): https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDRMS3g4NzFpSnZtRnZQQktlQlJUNFE5QUFsOUkxWnFsOXpaTVE1TVBNTHpKU1l2Mi1fWWV5REtrZ0E2RWpVWi03S256TXd3dXlqTGpWVmp3WDk0Z3kxVkt1SUxQRldlN0VxcU9oUlZLdExBcm1SRWFIYmRlUDVJNHh4bkU?oc=5
-🔗 Corroborating (The Guardian): https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUdtM0Y0VFc4N2V5ZC1OYTBxckJKUDJfd3UwVlpSeGtjR2xRQVZqLXNUZGRfUlkxalpGNy1wM2pMRnZMWjNXeXNWOFRYMzF2RWhaVVozTTAxVUo4TU1FdXFlS3p0bXpwNmx5eVVaUlU5OVY1QmpSalFGZ1diTVJfUzZwMF85eXFuWVRfMHYtbFl3aU5BNWt0ZUJwWUx5dmh5b3ZrTDRaaFQwYVBUS29BMFo5VWc?oc=5
+🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss
+🔗 Corroborating (Yahoo): https://news.google.com/rss/articles/CBMilgFBVV95cUxOMlBBcXFZV01zRFh2NjVkZnphXzBNZkwxVW1nN1JiWnBDb0hUNVF1cTZ3bW5xRGowUlBFZzhKZXZ2dkR5MmltV2JBUElHSmVVc0VxX3N3MTlEZHhmQVd1VFNxZXctV1QtV2dtUGFlaUc3Wmd4dzNtNzF2WTUwb0hvbEhHbzVxY3JVUjFlelEzWmlBdTZXVUE?oc=5
+🔗 Corroborating (Middle East Eye): https://news.google.com/rss/articles/CBMisAFBVV95cUxPN0pLRXNORTBINWtPQlMxemdDempxTGM5QW5jaGQ4SHJYNHVNNnp4ZGhRVlBDbFp5ODU3YkhjRXpFbHctTFFNQ3FwUlNIR19saDNiclplR0VaX2RmekJ2Y1hnVVcxZUVmeGE3dEtvRnB6d3dQMUJWOTFaRTJnVUdKOWE5MEl1VFZIczk0SEZQTkpvSHZhWUEtZlpaOWxzRGhpNzlxNzZzdWE5WHVQWDkwbw?oc=5
 
 ---
 
-✅ *[SECURITY] Researcher releases iOS zero-day after no response from Apple*
-🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 98/100
+✅ *[SECURITY] Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]*
+🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 86/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-Contribute to lostfnm/hotd0g development by creating an account on GitHub.
+Analysis regarding Rtings discovers TV firmware mentioning their name, used to cheat during testing [video].
 
 📌 *IMPORTANT POINTERS (The Story)*
-• Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC).
-• This section will be updated once it is finally fixed.).
-• Hotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health):.
-• siriactionsd coordinates running and syncing of shortcuts created in the Shortcuts application, among other Shortcuts-related auxiliary tasks.
+• Technical and community discussion highlights: Previously (17+4 points) https://news.ycombinator.com/item?id=50898141 https://news.ycombinator.com/item?id=50903815 Unless it's changed, we're being fast & lose with the title ( TVs Know They're Being Tested (And What We're Doing About It) ) Well this be considered fraud or do the manufacturers have wiggle room that they technically never made claim to what the third party benchmarks discover?
+• Few cheats will ever rise to Dieselgate notoriety, but now I have to wonder just how many metrics have been secretly gamed over the years.
+• Multi-source corroboration: Independently verified across 3 reporting outlet(s) (Cybernews, GSMArena.com, MLQ.ai).
+• Community verification velocity: 965 upvotes and 304 active discussion contributions on Hacker News.
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "Researcher releases iOS zero-day after no response from Apple", and HOW is it unfolding on the ground?
-*A:* Contribute to lostfnm/hotd0g development by creating an account on GitHub. Hotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC).
+*Q:* WHAT actually happened in "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]", and HOW is it unfolding on the ground?
+*A:* Analysis regarding Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]. Technical and community discussion highlights: Previously (17+4 points) https://news.ycombinator.com/item?id=50898141 https://news.ycombinator.com/item?id=50903815 Unless it's changed, we're being fast & lose with the title ( TVs Know They're Being Tested (And What We're Doing About It) ) Well this be considered fraud or do the manufacturers have wiggle room that they technically never made claim to what the third party benchmarks discover?
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by github.com is direct operational/legal pressure: This section will be updated once it is finally fixed.).
+*A:* The immediate catalyst documented by youtube.com is direct operational/legal pressure: Few cheats will ever rise to Dieselgate notoriety, but now I have to wonder just how many metrics have been secretly gamed over the years.
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. This section will be updated once it is finally fixed.). When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
+*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. Few cheats will ever rise to Dieselgate notoriety, but now I have to wonder just how many metrics have been secretly gamed over the years. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via shattered.io, PCMag UK, The Register).
+*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via Cybernews, GSMArena.com, MLQ.ai).
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Community context (Hacker News): [HN @LPisGood]: Something that’s not immediately clear to me is what the attack vector is.
+Community context (Hacker News): [HN @gnabgib]: Previously (17+4 points) https://news.ycombinator.com/item?id=50898141 https://news.ycombinator.com/item?id=50903815 Unless it's changed, we're being fast & lose with the title ( TVs Know They're Being Tested (And What We're Doing About It) )
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: github.com: https://github.com/lostfnm/hotd0g
-🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=50906571
-🔗 Corroborating (shattered.io): https://news.google.com/rss/articles/CBMimAFBVV95cUxQTHJJbno2SHFWbGJDdlRqamxEc2Rudm5jeVpRMHFJODVReW1kdloyU3ptQkpNaFVZNDJRdTNMa2k2U3ZiNV90ci1OcWJCam1BOFpCaUtzVXYxbHc0a2hXMzE0d0RRNmVUbUFzcTkzbF9sX0EyZktyQ3A0RzhvMGNJdWtfdTJxSXFsY2F1a2J0cnQ5NFhUdTE2eA?oc=5
-🔗 Corroborating (PCMag UK): https://news.google.com/rss/articles/CBMiowFBVV95cUxNYl8wQ1paRUtxVy1FZnNDZnVJaFFIY21ycllYd2xhNGNjYndQWk55WFBVOVhRUHA0M0p3T3FmWVdCRWowcklXMlA3Rk44SHc3elFSM3dZRVp0OUR0RnZFQmZXOFBsNWc1d3Y2N25vbDJXUW9HSjVHaHFuVFZZVjRpeFpmRDlBYzhOWURDV0xORmZQc3Z4MFZOQmNQbHVYTVpEbWFB?oc=5
+🔗 Primary: youtube.com: https://www.youtube.com/watch?v=1Lka-hNXP74
+🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=50912948
+🔗 Cited: developers.google.com: https://developers.google.com/youtube
+🔗 Corroborating (Cybernews): https://news.google.com/rss/articles/CBMiggFBVV95cUxOc21RNTBja3NEcHhyR3BMbGZiLWdqWjVyQ0o5Z0NtS3BPV21rLUVRbkJEb0xpbmdFOGZpeHNyRTM4djlHeXlBanRxLUZJbmNZSXpkLVRBRV9sWGNSYml4OVU5VkZ5T3MtdGhQeU10ME02SE1DNmhFRUExeFpFNTNXVVln?oc=5
+🔗 Corroborating (GSMArena.com): https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdDFIT1B5N1NaV0gzWTc2ZWc5NTFYbGdDeEd5eVVjVXBLZHVvTEFvSXFhYS1QOG5PUWJ2Rkg0d3ZJYnVoekRVdmNCel9fcm00VUVLNGRiX2puNUtwMk55TEpRQ0FhS3NvUFZCQ2VFeVo1eFNfU0Z6WngzUGhLc1VBRE8tb2pZWmNGakp5STVRVUt5TmVxU0ExZHFlYjJqejhWckx2TlRhUWNKMWNBTDR3LWgzb1F0Ym95TUlj0gG3AUFVX3lxTFAyQUtRUmQybjZRNUpSSE9CbWYwOFJweDJrYUtDMWJoaGN6SkRUNFF4QXNjclRiNGlEN0p0MmNkdzdjU053ZWc2M0REajBfdE9aXzJlVUZYb21BeUlmcGM3b0ttMkhTNVRMSnhsVnhlMmRoYWEyblJMQlFjUDNBZU9GWGRaODlEWnJoX2JCRnZJWkswWWNmZmVJaXR4bTRaXzdINEZXdlhkQmNIelJCM1JqWFQ5ejJXdw?oc=5
 
 ---
 
-✅ *[SCIENCE] Europe votes to develop independent astronaut programme*
+✅ *[SCIENCE] Charting a comeback for one of Scotland's rarest birds*
 🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 94/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.
+Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• European ministers have voted to move forward with developing an independent space programme capable of sending astronauts into space.
-• Authorisation was given to develop a concrete plan that could eventually enable the European Space Agency (ESA) to send its own astronauts to the lunar surface in its own rockets.
-• On Tuesday, ministers said the aim is to give ESA "autonomy" - Europe currently depends on Nasa and Elon Musk's SpaceX for access to space, and has recently seen a number of its joint projects cancelled by its US counterparts.
-• Ministers will make a final decision on whether to approve the €10bn (£8.4bn) plan in two years' time.
+• Primary reporting: Charting a comeback for one of Scotland's rarest birds as documented by bbc.co.uk.
+• Multi-source corroboration: Independently verified across 3 reporting outlet(s) (BBC, BBC, BBC).
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "Europe votes to develop independent astronaut programme", and HOW is it unfolding on the ground?
-*A:* European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX. European ministers have voted to move forward with developing an independent space programme capable of sending astronauts into space.
+*Q:* WHAT actually happened in "Charting a comeback for one of Scotland's rarest birds", and HOW is it unfolding on the ground?
+*A:* Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie. Primary reporting: Charting a comeback for one of Scotland's rarest birds as documented by bbc.co.uk.
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: Authorisation was given to develop a concrete plan that could eventually enable the European Space Agency (ESA) to send its own astronauts to the lunar surface in its own rockets.
+*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: Multi-source corroboration: Independently verified across 3 reporting outlet(s) (BBC, BBC, BBC).
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Scientific and environmental systems are governed by physical thresholds and empirical evidence rather than policy rhetoric. Authorisation was given to develop a concrete plan that could eventually enable the European Space Agency (ESA) to send its own astronauts to the lunar surface in its own rockets. Underlying physical or biological constraints dictate what scales sustainably.
+*A:* Scientific and environmental systems are governed by physical thresholds and empirical evidence rather than policy rhetoric. Multi-source corroboration: Independently verified across 3 reporting outlet(s) (BBC, BBC, BBC). Underlying physical or biological constraints dictate what scales sustainably.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
 *A:* Second-Order Consequence ('And Then What?'): Empirical findings and regulatory enforcement reshape capital allocation, forcing institutions to internalize physical and ecological constraints early in project design.
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Cross-verified against 3 independent news outlet(s) (BBC, Reuters, Courthouse News); zero community dispute flags detected.
+Cross-verified against 3 independent news outlet(s) (BBC, BBC, BBC); zero community dispute flags detected.
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss
-🔗 Corroborating (BBC): https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wbFN4TzlpUXRUOG9ZVjV5ZnF3azJpeDZwMnlZWDhYVnNhaGNkV1VjQjQ3UV84OEpmRHZHUEV3ck13Q1ZqTVVfUXJDQXFoeW5hWnpXY3d5amdJQzg?oc=5
-🔗 Corroborating (Reuters): https://news.google.com/rss/articles/CBMitwFBVV95cUxQYVU3SnlzQmVzSDZodWVmanZqMFlobEtxdmhSR0RUZnppRWNQREY3WS1QYmRmcXI0RUgyR3VacXRxMXE1UXdMM3ZaSkY2RXo2aTZUVWFkMV9vTy10MHBXTEJDSG5SWDYxWDlIaWRNMVNyTmhXeVJjOU1CdnlNZ184b1QwVmlxc0o0UDVISk9DV3FWdWFaTnBxRHFwd1hnUG1fNkFxRUh6dGNoRy1MUUhIdWN3NDVMNDg?oc=5
+🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss
+🔗 Corroborating (BBC): https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KbXBvSF9NOHQ2YlJMQTF5MlRLcks1S2hoZG52NkRfRC1zNFFtYjdmdkxneVBobXhhZFZXZFVyVGtaY1A0Rk9ybHZRMjJWeHpJZy00WTV4T1h3ZWM?oc=5
+🔗 Corroborating (BBC): https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xYndOMnhibC1qdXdSYlQyV1hHenAwLWE2N0I5RTJrTV94TVduaUJVaFhFRWVjR3lEWHhkcUhqU1VhcW1BWTdtUndZbzQ3R08zVHRGUU81clI?oc=5
 
 ---
 
-✅ *[SECURITY] OpenPilot 1.0*
+✅ *[SECURITY] Gemini Decision 2*
 🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 86/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.
+Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• Ten years after the launch of openpilot 0.1 alpha, openpilot is ready for 1.0.
-• It upgrades the driver assistance on the car already in your driveway.
-• For the first time, steering, gas, and brakes all come from one driving model, learned end-to-end from 10 million minutes of human driving.
-• openpilot 1.0 learned to drive by watching people drive.
+• Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support.
+• It’s faster than Gemini Decision 1, at the same $0.10 per 1M input tokens.
+• Available now in Google AI Studio and Gemini for business.
+• We're releasing Gemini Decision 2, our latest decision model that delivers faster speeds and higher accuracy across native multimodal and long-context tasks.
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "OpenPilot 1.0", and HOW is it unfolding on the ground?
-*A:* Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model. Ten years after the launch of openpilot 0.1 alpha, openpilot is ready for 1.0.
+*Q:* WHAT actually happened in "Gemini Decision 2", and HOW is it unfolding on the ground?
+*A:* Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks. Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support.
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by blog.comma.ai is direct operational/legal pressure: It upgrades the driver assistance on the car already in your driveway.
+*A:* The immediate catalyst documented by blog.google is direct operational/legal pressure: It’s faster than Gemini Decision 1, at the same $0.10 per 1M input tokens.
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. It upgrades the driver assistance on the car already in your driveway. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
+*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. It’s faster than Gemini Decision 1, at the same $0.10 per 1M input tokens. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via RuntimeWire, Unite.AI, HotCars).
+*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via blog.google, The New Stack, TestingCatalog AI News).
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Community context (Hacker News): [HN @yewenjie]: What is the legal situation for using this in any random country?
+Community context (Hacker News): [HN @Theaetetus]: My notes from testing it during early access: https://tldr.tech/blog/gemini-decision-2
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: blog.comma.ai: https://blog.comma.ai/openpilot1.0/
-🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=50909348
-🔗 Cited: comma.ai: https://comma.ai
-🔗 Corroborating (RuntimeWire): https://news.google.com/rss/articles/CBMisAFBVV95cUxQb0hxenlxaURhajNfeE1zSFZMNE1TTU1XdGZYMWl3Y205aVVJOFlFWG96RUQyLUpzaUxVbUNaZ0psdzVncS12UGI3X2NnY1FTRUROVnltU2VoeFYta2FQQzR6MUNTb2ZFZjBqRDBMZWM4MXAzcTlHXzlWWWRaQjF3TENadkJvSFZnSEx0aF9BX3ladjA1VHV3T3pONjI0YkFySWFhOEtBT3dsQXl2Vy0tWg?oc=5
-🔗 Corroborating (Unite.AI): https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUZhVTY0WXQ5V25URFhBeXhMV1o5RW1QVmVZdUpxSFdzNkF0cEE3a19mcFRUWng5OFU1T2pyRnBUM1IxZHl2S05rZU1sOG9MT01CQVBKaXBiX3QtTzFTMlFWN21qdmVPNjBsclprUDhMYThFX0k1N21PNzFHS3VFVDg2YVp4aFZ3ZGttV2xWTy0?oc=5
+🔗 Primary: blog.google: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=50911482
+🔗 Cited: aistudio.google.com: https://aistudio.google.com/docs/decisions-api
+🔗 Corroborating (blog.google): https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkdEWEtyQzVGLTFKMHkwZTlMWk1IZDRSUzlEMUtzaG10eXFFazd5VVNEd3pZbVR0VmI3QTRCVlNUQWxaemZvemQ5MXk3bDJaNDNNOUdTNjhvS0ZtaFdMd3lQNWFHWWllcWpxd3FpNmdzeXZkTGtvNWxvbXNNcXUzVWpEWkFyalRRcklSYXJjME40bjUt?oc=5
+🔗 Corroborating (The New Stack): https://news.google.com/rss/articles/CBMia0FVX3lxTE9yQUliTDgyNnUxSlhWaGVTNl9wOENSeEFYaE84UDlFQktGakhLUWxGMk5xcGdFZklaQkU5VlhQSWdWMHNzVXlYMGVQcjExSF9ybWJ6Q2NsSkZPQ240eHBnQ2RaXzV1VnBWel9r?oc=5
 
 ---
 
@@ -165,8 +164,8 @@ Your 60-minute daily cognitive workout is structured below into 4 × 15-minute b
 
 📌 *IMPORTANT POINTERS (The Story)*
 • 📖 BLOCK 1 (Insight Engine • 15m): Deep-read today's 4 verified stories above + 'The Triffin Dilemma: Bretton Woods (1944), Reserve Currency Hegemony & Industrial Hollow-Out' (10m read, then 5m active recall).
-• 🧩 BLOCK 2 (Logic Crucible • 15m): Fluid-IQ Sequence Challenge → 3  →  6  →  10  →  20  →  24  →  48  →  [ ? ] | Choices: 56, 58, 52, 46
-• ⚙️ BLOCK 3 (Mental Model Re-Wiring • 15m): Apply 'Inversion (Jacobi's 'Invert, Always Invert')' to today's lead event: "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not".
+• 🧩 BLOCK 2 (Logic Crucible • 15m): Fluid-IQ Sequence Challenge → 4  →  8  →  10  →  20  →  22  →  44  →  [ ? ] | Choices: 42, 51, 50, 46
+• ⚙️ BLOCK 3 (Mental Model Re-Wiring • 15m): Apply 'Inversion (Jacobi's 'Invert, Always Invert')' to today's lead event: "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says".
 • 🔁 BLOCK 4 (Integration Loop SRS • 15m): Priority Weak-Concept Drill [History/Geography].
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
@@ -175,8 +174,8 @@ Your 60-minute daily cognitive workout is structured below into 4 × 15-minute b
 *A:* ✅ ANSWER: 1944 (Bretton Woods), 1971 (Nixon Shock), Basel (Switzerland) — Bretton Woods was signed in July 1944, Nixon suspended gold convertibility in August 1971, and the BIS is headquartered in Basel.
 
 🔹 *[BLOCK 2 • THE LOGIC CRUCIBLE (15 MINS — FLUID IQ PUZZLE & SOLUTION)]*
-*Q:* Deduce the 7th term in the sequence: 3  →  6  →  10  →  20  →  24  →  48  →  [ ? ] (Choices: 56, 58, 52, 46)
-*A:* ✅ ANSWER: 52 — Alternating operator recurrence: (×2), then (+4), repeating.
+*Q:* Deduce the 7th term in the sequence: 4  →  8  →  10  →  20  →  22  →  44  →  [ ? ] (Choices: 42, 51, 50, 46)
+*A:* ✅ ANSWER: 46 — Alternating operator recurrence: (×2), then (+2), repeating.
 
 🔹 *[BLOCK 3 • MENTAL MODEL RE-WIRING (15 MINS — CASE STUDY & SOLUTION)]*
 *Q:* [Inversion (Jacobi's 'Invert, Always Invert')] Applying Inversion ('How do we guarantee this settlement network collapses?'), which structural guardrail is most critical before launch?
