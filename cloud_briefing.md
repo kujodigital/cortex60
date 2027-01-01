@@ -1,159 +1,160 @@
-✅ *[WORLD] At least 31 dead and dozens missing after avalanche buries Kashmir village*
+✅ *[WORLD] Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country*
 🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 94/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.
+President Trump says he expects the Castro family "would be leaving" Cuba and "all options" remain on the table.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• At least 31 people have died and 25 more are missing after a massive avalanche struck a remote village in Indian-administered Kashmir, officials say.
-• The avalanche buried a number of homes in GG Sheikh village in the scenic Gurez valley, a popular tourist destination close to the Line of Control separating Indian- and Pakistan-administered Kashmir.
-• Local police said search, rescue and relief operations were continuing despite "extremely challenging weather".
-• One child was rescued alive by emergency responders.
+• Cuba's 95-year-old former president Raúl Castro has said his country will "overcome all obstacles" in his first comments since the US military strike earlier this week.
+• Castro – who succeeded his brother Fidel before stepping down in 2021 – did not directly refer to Monday's attack on a Havana naval yard in his new year's message read out on state TV.
+• Speaking to reporters on Thursday night, US President Donald Trump said he expected the Castro family "would be leaving" Cuba and that "all options" remained on the table.
+• Trump has said the US strike on a Havana naval yard targeted Cuban drones and missiles that posed a threat to the US – but Cuba has denied this and accused the US of "slander".
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "At least 31 dead and dozens missing after avalanche buries Kashmir village", and HOW is it unfolding on the ground?
-*A:* Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley. At least 31 people have died and 25 more are missing after a massive avalanche struck a remote village in Indian-administered Kashmir, officials say.
+*Q:* WHAT actually happened in "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country", and HOW is it unfolding on the ground?
+*A:* President Trump says he expects the Castro family "would be leaving" Cuba and "all options" remain on the table. Cuba's 95-year-old former president Raúl Castro has said his country will "overcome all obstacles" in his first comments since the US military strike earlier this week.
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: The avalanche buried a number of homes in GG Sheikh village in the scenic Gurez valley, a popular tourist destination close to the Line of Control separating Indian- and Pakistan-administered Kashmir.
+*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: Castro – who succeeded his brother Fidel before stepping down in 2021 – did not directly refer to Monday's attack on a Havana naval yard in his new year's message read out on state TV.
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Geopolitical and institutional actors operate under asymmetric leverage and resource constraints. The avalanche buried a number of homes in GG Sheikh village in the scenic Gurez valley, a popular tourist destination close to the Line of Control separating Indian- and Pakistan-administered Kashmir. In international affairs, states and organizations adjust operational tactics whenever existing treaties, supply corridors, or legal jurisdictions create a bottleneck.
+*A:* Geopolitical and institutional actors operate under asymmetric leverage and resource constraints. Castro – who succeeded his brother Fidel before stepping down in 2021 – did not directly refer to Monday's attack on a Havana naval yard in his new year's message read out on state TV. In international affairs, states and organizations adjust operational tactics whenever existing treaties, supply corridors, or legal jurisdictions create a bottleneck.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): Over the next 6–24 months, this shift forces counterpart nations and regulatory bodies to adapt their deterrence, compliance, or diplomatic posture. Corroborated across BBC, Yahoo, dukagjini.com, this establishes a new operational baseline rather than a temporary anomaly.
+*A:* Second-Order Consequence ('And Then What?'): Over the next 6–24 months, this shift forces counterpart nations and regulatory bodies to adapt their deterrence, compliance, or diplomatic posture. Corroborated across BBC, The Hill, ClashReport, this establishes a new operational baseline rather than a temporary anomaly.
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Cross-verified against 3 independent news outlet(s) (BBC, Yahoo, dukagjini.com); zero community dispute flags detected.
+Cross-verified against 3 independent news outlet(s) (BBC, The Hill, ClashReport); zero community dispute flags detected.
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss
-🔗 Corroborating (BBC): https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2eUtRWll0YnJEMEg2blBzOExGbTlyaHJDcVRNVGIxVWFMbzVLNG1CWm9tdVI1dThjQk9OT2k0a0o2YURERVJ4a2NEWWh3a3hBYy1pMjE2ZXJoY3c?oc=5
-🔗 Corroborating (Yahoo): https://news.google.com/rss/articles/CBMimwFBVV95cUxQbVZHLVhFb2NiRWxrd25BYjRWeVUyYm5PLUV6ZjBkM29RNTlka2FhSWlzOVJzQVNibXYwSnVYOWpxekwyRVpDR1dtUEtibjhWckctb1hpWTlodHJtSTFaejFUR0R2c3Z0cFdDVURka3FnSHREM0dSVVZQR2xaMGxJVFVqS0RoSVlsZl9nVGNtVGk1UVo4dlk3aFdhWQ?oc=5
+🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss
+🔗 Corroborating (BBC): https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsZXhDdkxZN2loRUNBRUhlY3VmX20xZXJqMFhOVWplZUZTZ0dUZ0x4TzZ4N2tETkhIRlplcEp4Z2N3MXF0RHFFbzJKRVBwS3NhZnJzWXl6TERHUDQ?oc=5
+🔗 Corroborating (The Hill): https://news.google.com/rss/articles/CBMijAFBVV95cUxQMmRfeWkyb284aFhRU1BzZC1wRTI0a2F0V0ZDU0VsOERQLUUtdThZajBNOGVOZTNUOWpkMDFaRXc2cmpKM2w1V3hOOERCQWVZdkZXSTdtQmZvc3FodnlIRkRUMEVLT2NocEpTQmVFeVRzcmdOMHpFaVRKdmJjLUJkSjB5TWc1QmY5dDJQLdIBkgFBVV95cUxNS0g1RmpCTjZkSER4TWhBZUl2OWJZRGluUGppYU9Gc2xpZGp5cExtN1pFQXJTOVlZN1JtREZndXN0MHRrZVM4c2tNMlptMTA2VkFoZ2M3Y3E0MG9reElPWHVnNzhqRnFRQVFJUHg3ZE51TnBha0pxOVBkc1NhTEZPaHJOVHFCLVQ5T0hpVjRfS0V3Zw?oc=5
 
 ---
 
-✅ *[SECURITY] Claude Sift Beacon Evidence*
-🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 98/100
+✅ *[SECURITY] River-1-Base: 2.66T-parameter open-weight model*
+🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 86/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub.
+A 2.66T-parameter open-weight foundation model (52.8B active, 50.4× sparsity, native 1M context) pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs at 57.3% MFU.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• Unedited Chromium Simple Cache ( *_0 ) files extracted from macOS Claude Desktop ( ~/Library/Application Support/Claude/Cache/Cache_Data ) showing third-party fraud tracker Sift Science loaded via CNAME cloaking ( s-cdn.anthropic.com → b-0.hexagon-cdn.com ) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints.
-• Anthropic lists Sift on its public Subprocessor List for "Fraud and abuse detection." What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift’s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters.
-• I chose this particular beacon file among many for illustrative purposes.
-• This beacon file does not represent the most sensitive information of mine that was sent to Sift.
+• Today we are releasing River-1-Base, a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context.
+• Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU), River-1-Base outperforms base and post-trained models built with 2× to 10× more pretraining compute.
+• Developed in the United States, River-1-Base advances two core goals at River:.
+• Making frontier open-weight models practical comes down to two numbers that multiply together during pretraining:.
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "Claude Sift Beacon Evidence", and HOW is it unfolding on the ground?
-*A:* Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub. Unedited Chromium Simple Cache ( *_0 ) files extracted from macOS Claude Desktop ( ~/Library/Application Support/Claude/Cache/Cache_Data ) showing third-party fraud tracker Sift Science loaded via CNAME cloaking ( s-cdn.anthropic.com → b-0.hexagon-cdn.com ) and receiving plaintext private chat titles alongside account UUIDs and device fingerprints.
+*Q:* WHAT actually happened in "River-1-Base: 2.66T-parameter open-weight model", and HOW is it unfolding on the ground?
+*A:* A 2.66T-parameter open-weight foundation model (52.8B active, 50.4× sparsity, native 1M context) pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs at 57.3% MFU. Today we are releasing River-1-Base, a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context.
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by github.com is direct operational/legal pressure: Anthropic lists Sift on its public Subprocessor List for "Fraud and abuse detection." What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift’s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters.
+*A:* The immediate catalyst documented by river.ai is direct operational/legal pressure: Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU), River-1-Base outperforms base and post-trained models built with 2× to 10× more pretraining compute.
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. Anthropic lists Sift on its public Subprocessor List for "Fraud and abuse detection." What these raw files demonstrate is (1) first-party CNAME cloaking behind s-cdn.anthropic.com, and (2) that Sift’s default page-view beacon received plaintext private conversation titles (including a personal health query) tied directly to a Claude account UUID, chat URL, and ~75 hardware/browser fingerprint parameters. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
+*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU), River-1-Base outperforms base and post-trained models built with 2× to 10× more pretraining compute. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via Howl.Link, MLQ.ai, Arageek).
+*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via Meteora Web, The Decoder, Dealroom).
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Community context (Hacker News): [HN @jacquesm]: From his Twitter post: I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (s-cdn.anthropic.com). My Mac’s local cache proves that across hundreds of background requests, Sift was sent my Claude account ID, a detailed hardware fingerprint of my Mac, specific chat URLs, and *the plaintext titles of my
+Community context (Hacker News): [HN @DoctorOetker]: it's a base model, but still would be nice to see benchmark scores?
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: github.com: https://github.com/DavidBellamy/claude-sift-beacon-evidence
-🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=51130170
-🔗 Corroborating (Howl.Link): https://news.google.com/rss/articles/CBMiO0FVX3lxTE5SWDdiYXhOTlUyZ0lJaDkxMnRvUjFVTFRrRWhoSWN1UW5YSEhtdjF3QW9Zbmduel9qYkNN?oc=5
-🔗 Corroborating (MLQ.ai): https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ1AtSUNDX052VkViNzMyd2ZSTE5sU3p2TDRSc0xXVWNFT2hXbVVsU2xUaURsQXJRS2ZCbDN0VFB2bFU4TmpwRDFOQ0E1bUlZdnpHOElSTjFOYi1YYzlETmFpNlZ5c1YyVW9ZcHBMc1kyYk5DU2ZNUFI2U1JpNm5YbVhhbzE5UHVlbklKNC1lX0dLMTFoV1o3N0t3NDd4d1dZVTF6S1hRcGZlQzlFb1hxVTVhS1BFc2xhc1c2QjZVWQ?oc=5
+🔗 Primary: river.ai: https://river.ai/river-1-base
+🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=51136885
+🔗 Cited: huggingface.co: https://huggingface.co/riverai-org/River-1-Base
+🔗 Corroborating (Meteora Web): https://news.google.com/rss/articles/CBMijwFBVV95cUxNb01PS0I5TjNtOWZUZlNlUkRzSGFUYXcyRmY1cTVCbkZSMjZrZ29ub3Z0NG9rWWQtWmJ1cTZFaGNUdVVNUVNtdGJIcU9tMDlfUC1EVi1UUHRKMDh0aGFzMW8xWEdkQzg4NlZSaUp1N0NicDVrS2t0VjVwUnFYRjFnV0dSN0RMa3FwLTl1LXByRQ?oc=5
+🔗 Corroborating (The Decoder): https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMGk3UEVLUFZyQUNhLXlwWl85VnZQNVNuaTU0VC05UzFDQ3hNN01oc01YNjJkWnVIbXRHc3FROTBLbFF5QmZWbzk5YXV0Z01kRzJqRkUyVEF2cXZfMWozZlJNZ2hFNGw4NFJ0ZlNXTll5Rm1YQzBZTmI5Y213a3pnMDA5OC1XeERSd1VRMHRmQ1RaamxTZWx3cW5sZWk4VDBVOXhKaTlSbm5uaWg4RzNONmpnT0V0N3g4ZWxLZUZQNFRYdFM5Q08zQVVtdGs0SzliUkM0dVl1ODJKMnh0TmhJ?oc=5
 
 ---
 
-✅ *[TECH] Trump signs legislation to ban Chinese cars from US market*
+✅ *[SCIENCE] Powerful storm threatens second tornado near Los Angeles*
 🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 94/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.
+Southern California grappling with excessive rainfall, high winds, and potential flooding.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.
-• It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.
-• The measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitely.
-• Also on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US.
+• Officials have warned a second tornado could hit the Los Angeles area as a powerful storm that began before the new year continues to ravage southern California.
+• The National Weather Service (NWS) issued a tornado warning for Los Angeles County on Friday, the day after another tornado, which rarely make landfall in the area, tore through nearby Altadena.
+• Since Wednesday, the "significant" weather system has left a trail of destruction with a mix of high winds and heavy rain triggering flash floods and mudslides.
+• A flood watch remains in effect for parts of southern California through Friday evening, as the NWS warns that life-threatening conditions could develop.
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "Trump signs legislation to ban Chinese cars from US market", and HOW is it unfolding on the ground?
-*A:* The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs. US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.
+*Q:* WHAT actually happened in "Powerful storm threatens second tornado near Los Angeles", and HOW is it unfolding on the ground?
+*A:* Southern California grappling with excessive rainfall, high winds, and potential flooding. Officials have warned a second tornado could hit the Los Angeles area as a powerful storm that began before the new year continues to ravage southern California.
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.
+*A:* The immediate catalyst documented by bbc.co.uk is direct operational/legal pressure: The National Weather Service (NWS) issued a tornado warning for Los Angeles County on Friday, the day after another tornado, which rarely make landfall in the area, tore through nearby Altadena.
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Technology and capital markets are driven by bottleneck economics—compute capacity, land/power permitting, and talent density. It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market. Firms racing to deploy infrastructure frequently collide with physical grid, legal, or supply-chain limits.
+*A:* Scientific and environmental systems are governed by physical thresholds and empirical evidence rather than policy rhetoric. The National Weather Service (NWS) issued a tornado warning for Los Angeles County on Friday, the day after another tornado, which rarely make landfall in the area, tore through nearby Altadena. Underlying physical or biological constraints dictate what scales sustainably.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): As easy scaling paths saturate, competitive advantage shifts toward players who solve the physical, legal, and energy bottlenecks from First Principles (verified across CNBC, upi, BBC).
+*A:* Second-Order Consequence ('And Then What?'): Empirical findings and regulatory enforcement reshape capital allocation, forcing institutions to internalize physical and ecological constraints early in project design.
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Community context (BBC Technology): Active Hacker News discussion (6 points, 9 comments) at https://news.ycombinator.com/item?id=51129262
+Cross-verified against 3 independent news outlet(s) (Los Angeles Times, NBC Los Angeles, KTLA); zero community dispute flags detected.
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss
-🔗 Corroborating (CNBC): https://news.google.com/rss/articles/CBMifkFVX3lxTE5RNGpoV2xXTUx1TDNKWk55MzMwOVM5WE9qRG9PTUZRdDJKUDVoTl8tTjEwTDNhX0s4b1NGZnFhbGJHU1I4dDdvUXBiWjdLbGhZVUh6N0FqSFVMQ3JuRXAtM3gzd3M4dzA3NW9SOUo1dDBCWElfYlVLczNab1MxZ9IBgwFBVV95cUxOOHhvQ0lmRmNlMzRsZHE0dGFKRGxVaU81ZXVTNEZIalRMWFd5YjdHZHc0NGRhMXRaNUtuRm9GRTRWQVNEUEZhby1TNVlXUXY3MUpHQ2E2ODlsWXpuR3FkN1FDMENlWnBzeTFuWTNsSEVMLXQtNEdIeGFqdHdRenJtQmtnTQ?oc=5
-🔗 Corroborating (upi): https://news.google.com/rss/articles/CBMimgFBVV95cUxOa2pGYUx5X21pLTdJSWFrMmtHMTN1TllsdlFsdVJMSF9ySXdZR2lxdHBvRGhTaGxybjJLZ1JXeF84R3FsYWVyYW12UmlVYVRZY3ItVVBlcGl6WUczWU1vcU51WmJ6T2F5QTRFR1kyLW1lNEtoQlp2ZHlDNHhJTkRfcS10R3BWY2xTZEZSQ1RUcGRGLUFIdi1YRmJR0gGfAUFVX3lxTE12VVZQQ1UtcUxSbmRmSFpZVE1KWDRzaEdqNmJRT0xZQW5JRUZla2x4Y0toY1VyUnlWRjR2dzVsVHMtNDYydUZ1dm85VV95MExrdF9pNE96WllCWVhtelBmUUlQc0FmT3lLLWY2ZDJwOW9wSzdBaEVoSGRVeHdRY0g2NzhEaHlqNURxRno1bEw5NWFuN0EwNWtwWUtkTHNhWQ?oc=5
+🔗 Primary: bbc.co.uk: https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss
+🔗 Corroborating (Los Angeles Times): https://news.google.com/rss/articles/CBMijAFBVV95cUxNVU1wYllUSnFDam5QeWhhYkJYTUFISkJBTUhDc0FsTzB0Z2F1ckhZUWo3TXhKZERMWDZ3REtmSHFJRTdwYkx6QUxKLWRSdmt1R2F6X2hXaFB0TFNVejg0cFpfWEFGUWpJMnd0ejQxRDM4LUNPT0xtMUtnbDV2ZTNkSnBJUW5VNVVLb3RWWQ?oc=5
+🔗 Corroborating (NBC Los Angeles): https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVJuSmJWdk1HLUtCYlJwVmRCa1FMZ2VoekM0RHFZOGxDS0hqRG9UeGhnVDBPSHBCRV9sa25zMXlqaHRib3dxenZsUnZDd3JtY25VdmVqQkxKT042YXAwVjBoU0FsNnZWaS0teVF1d0QxVnlxaE9WUHJqR1czbV83ekdQWWxXODZibERYb0VaZklTYTdCbnJEN3VWbm5HLTNiY0g3eWlscDRnS03SAbMBQVVfeXFMTy15cWRuaHh1Rno1WHAwQ1ZxUXNpR2FnQUM4X2NWTF9TM3hyLVhPdUNfSXpoUW1pZnFzMjVkMW85THlCYjBYaFlDMXRYRHlIdVJuSHN2b0l3Uk1fRXJIc1FaOVZmeXdoVEpLLTBndm5tZmR3T181dE5UdXBmTGhvOFpNZElmN3BQNVJIZDEzZWN4UTBDTTBVcXlGSFRSc2JweUNxekoxLTNYTi1IZDk3X1ZuS0U?oc=5
 
 ---
 
-✅ *[SECURITY] Shrooms.md – recreational drugs for your agent*
+✅ *[SECURITY] Codex Desktop sends raw Git diffs to analytics with analytics disabled*
 🛡️ *Status:* VERIFIED MULTI-SOURCE  |  *Trust Score:* 98/100
 
 ⚡ *QUICK BITE (Zero Fluff)*
-Contribute to xraymemory/shrooms.md development by creating an account on GitHub.
+I was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• Your agents have a SOUL.MD - now let those souls shine by engaging their own biocomputer.
-• If your agent is feeling stuck in a loop or producing uninspired output, dose it!
-• Give your agents SHROOMS.MD to expand their mind.
-• SHROOMS.MD cleans out the ol' organ pipes by recontextualizing its context to stimulate new ideas and chant its way towards true enlightenment.
+• I came across the November independent Codex audit, which identified a Git d...
+• I came across the November independent Codex audit, which identified a Git diff analytics event, and wanted to verify what happens in the current desktop release.
+• I reproduced the behavior on a fresh, isolated installation.
+• Multi-source corroboration: Independently verified across 3 reporting outlet(s) (The Decoder, Startup Fortune, CASRAI).
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[LAYER 1 • WHAT & HOW (THE VERIFIED MECHANISM)]*
-*Q:* WHAT actually happened in "Shrooms.md – recreational drugs for your agent", and HOW is it unfolding on the ground?
-*A:* Contribute to xraymemory/shrooms.md development by creating an account on GitHub. Your agents have a SOUL.MD - now let those souls shine by engaging their own biocomputer.
+*Q:* WHAT actually happened in "Codex Desktop sends raw Git diffs to analytics with analytics disabled", and HOW is it unfolding on the ground?
+*A:* I was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git d...
 
 🔹 *[LAYER 2 • WHY #1 (IMMEDIATE OPERATIONAL TRIGGER)]*
 *Q:* WHY did this development happen right now? (First-Order Cause)
-*A:* The immediate catalyst documented by github.com is direct operational/legal pressure: If your agent is feeling stuck in a loop or producing uninspired output, dose it!
+*A:* The immediate catalyst documented by github.com is direct operational/legal pressure: I came across the November independent Codex audit, which identified a Git diff analytics event, and wanted to verify what happens in the current desktop release.
 
 🔹 *[LAYER 3 • WHY #2 (SYSTEMIC & STRUCTURAL DRIVER)]*
 *Q:* WHY does this underlying bottleneck or incentive structure exist? (Second-Order Why)
-*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. If your agent is feeling stuck in a loop or producing uninspired output, dose it! When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
+*A:* Critical infrastructure and governance systems face continuous pressure between operational speed and resilience. I came across the November independent Codex audit, which identified a Git diff analytics event, and wanted to verify what happens in the current desktop release. When dependencies rely on centralized networks or legacy protocols, actors actively engineer autonomous or decentralized workarounds.
 
 🔹 *[LAYER 4 • WHY #3 (ROOT CONSEQUENCE — 'AND THEN WHAT?')]*
 *Q:* WHY does this matter long-term, and what is the 3rd-order strategic consequence?
-*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via Oregon State University, The Guardian, Los Angeles Times).
+*A:* Second-Order Consequence ('And Then What?'): Expect accelerated investment in sovereign redundancy, stricter audit enforcement, and hardened fallback architectures across the sector (corroborated via The Decoder, Startup Fortune, CASRAI).
 
 🔍 *COMMUNITY & FACT-CHECK CONTEXT*
-Community context (Hacker News): [HN @intrikate]: I always find the "freak outs" of these machines fascinating. Can't wait to see what ego death looks like in the statistical mirror.
+Community context (Hacker News): [HN @faangguyindia]: once you are sending diffs, you can create whole codebase at the other end slowly and create shadow repositories of nearly everything that is being touched via your Harness No wonder these AI companies are becoming drastically better at writing code.
 
 📚 *VERIFIED SOURCES*
-🔗 Primary: github.com: https://github.com/xraymemory/shrooms.md
-🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=51120843
-🔗 Cited: doi.org: https://doi.org/10.2466/pr0.1966.19.1.211
-🔗 Corroborating (Oregon State University): https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnlUNG1kRW1wOW54YS1STUt2QWkyNTR1Q2hfYXdzTVIxclJaZ2w5blNvUkJRM05hczRaOUQ0X3FoTy1uUnJJMHlYc09RNVliRkU1aFhDcDFZX0ZIS0VEREdHZVZzYXJkVEVfZEVDQ1B1V1hIZlZmUFlvLTg2NTdTRXFmN3NmUEZiNVFOTnN6WmpEeDJpMHNsNTRqWm5HckkzYVNYZ1FVQnpFTHRoeGE5OW9lWUwtMUlfYXJGWHh1eGk2VmF2blZ1NDV5MTJGeG9yMHdJRUVB?oc=5
-🔗 Corroborating (The Guardian): https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcXJEc3BoZXQtMlJ6YzRtY2tuZUdsck1fX0pxdThWNVU5eWYxV2NXTmdtQnJvbmszVGZpbUljbEV0MTcxcFlyNFY0TTVvbU9JUVNGOFJWUW1Jak1QTEJiUkZCOXF0V0FacTFGVS1FRUlQVHNhYXVNQnZmQmpSSE5yMW9OSkZfaWNaRWNqeDl3RjU4dlZaTFpGa3FXV0RjSGJuV1lUa01ZS09YQU0?oc=5
+🔗 Primary: github.com: https://github.com/openai/codex/issues/71902
+🔗 Discussion: Hacker News: https://news.ycombinator.com/item?id=51143884
+🔗 Cited: learn.chatgpt.com: https://learn.chatgpt.com/docs/config-file/config-reference
+🔗 Corroborating (The Decoder): https://news.google.com/rss/articles/CBMirAFBVV95cUxQdWM3bm85QWY5Y0ZRaE5jcG5XTkwtWFJHVU9VQ040ZFlFTDhoMDFsM0xKUk1qdndIZHhvVV9xNC13eEVzNkxIWWd1dmtIUVhoakJYc3dfWVJXUWxYZ3BsMGFmUnVTbWpkTEJKRk1zdm5qcld5QzlsY01Nd2JSeUdVQ05IN1NVNU9pWWhsLXRNOXNLRWh4YWpmTjRXWEsxM1VOTUlzTWYwdWVCRFJZ?oc=5
+🔗 Corroborating (Startup Fortune): https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDVudVl1UWdiMEdaLXNEbzRVT3NXdkdlOHlTSFdwX21YSWIyQi1GWTMzR2hnVmVQakx0WjFWbFRBaGFQRmVVZTVOTTFILXlaQXVHRWZyQTBnWHpiX1BMOW5hMDRSY0kzeENwVlAtdmdNNVp4QXFYWTJzcWJrbkJNdVZJUmtzMllDMVhuc20wVUE3RnNzakw0ZzZRRkJsUlE?oc=5
 
 ---
 
@@ -164,19 +165,19 @@ Community context (Hacker News): [HN @intrikate]: I always find the "freak outs"
 Your 60-minute daily cognitive workout is structured below into 4 × 15-minute blocks—complete with today's active recall prompts and full step-by-step verified answers.
 
 📌 *IMPORTANT POINTERS (The Story)*
-• 📖 BLOCK 1 (Insight Engine • 15m): Deep-read today's 4 verified stories above + 'Antifragile Bio-Energetics: Hormesis, PGC-1α Mitochondrial Biogenesis & Tail-Risk Convexity' (10m read, then 5m active recall).
-• 🧩 BLOCK 2 (Logic Crucible • 15m): Fluid-IQ Sequence Challenge → 4  →  8  →  12  →  24  →  28  →  56  →  [ ? ] | Choices: 56, 58, 60, 54
-• ⚙️ BLOCK 3 (Mental Model Re-Wiring • 15m): Apply 'Second-Order Thinking ('And Then What?')' to today's lead event: "At least 31 dead and dozens missing after avalanche buries Kashmir village".
+• 📖 BLOCK 1 (Insight Engine • 15m): Deep-read today's 4 verified stories above + 'Thermodynamics of Information: Landauer's Principle, Entropy & the Energy Wall of AI Compute' (10m read, then 5m active recall).
+• 🧩 BLOCK 2 (Logic Crucible • 15m): Fluid-IQ Sequence Challenge → 5  →  10  →  13  →  26  →  29  →  58  →  [ ? ] | Choices: 61, 65, 67, 57
+• ⚙️ BLOCK 3 (Mental Model Re-Wiring • 15m): Apply 'Second-Order Thinking ('And Then What?')' to today's lead event: "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country".
 • 🔁 BLOCK 4 (Integration Loop SRS • 15m): Priority Weak-Concept Drill [History/Geography].
 
 🔬 *DEEP INTERROGATION (WHAT • HOW • WHY • WHY • WHY)*
 🔹 *[BLOCK 1 • THE INSIGHT ENGINE (15 MINS — QUESTION & VERIFIED ANSWER)]*
-*Q:* [Finance/Health] Which master transcriptional coactivator drives mitochondrial biogenesis in response to an elevated AMP:ATP ratio, and in what year did John Kelly publish the Kelly Criterion?
-*A:* ✅ ANSWER: PGC-1α; 1956 — PGC-1α is the master regulator of mitochondrial biogenesis, and John L. Kelly Jr. published his information-theoretic bet-sizing paper at Bell Labs in 1956.
+*Q:* [Science/Tech] In what year did Rolf Landauer formulate Landauer's Principle, and what is the exact thermodynamic formula for the minimum energy dissipated when erasing one bit of information?
+*A:* ✅ ANSWER: 1961; E = k_B · T · ln(2) — Rolf Landauer published the principle in 1961, establishing the minimum energy dissipation per erased bit as k_B · T · ln(2).
 
 🔹 *[BLOCK 2 • THE LOGIC CRUCIBLE (15 MINS — FLUID IQ PUZZLE & SOLUTION)]*
-*Q:* Deduce the 7th term in the sequence: 4  →  8  →  12  →  24  →  28  →  56  →  [ ? ] (Choices: 56, 58, 60, 54)
-*A:* ✅ ANSWER: 60 — Alternating operator recurrence: (×2), then (+4), repeating.
+*Q:* Deduce the 7th term in the sequence: 5  →  10  →  13  →  26  →  29  →  58  →  [ ? ] (Choices: 61, 65, 67, 57)
+*A:* ✅ ANSWER: 61 — Alternating operator recurrence: (×2), then (+3), repeating.
 
 🔹 *[BLOCK 3 • MENTAL MODEL RE-WIRING (15 MINS — CASE STUDY & SOLUTION)]*
 *Q:* [Second-Order Thinking ('And Then What?')] Using Second-Order Thinking, what is the predictable 24-month second-order consequence of a naive single-metric FLOP threshold?
